@@ -1,0 +1,472 @@
+{
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "coverage": [
+    "按北京时间 11 月 16 日至 22 日检索，参考 16 至 18 日的历史日报并追溯原文。核对巴拿马总统府、First Quantum、智利环境评审与执法案卷、KGHM 季报及加拿大本地采访和听证报道，确认谈判、审批、生产及发运进展。秘鲁矿业部初报的全国数据通过两家当地行业媒体核对。",
+    "核对澳交所公告、伦敦监管披露、约翰内斯堡交易所 SENS、Koryx 和 Viscaria 公告及阿曼通讯社采访转述，确认澳洲、非洲、欧洲和中东项目及运营节点。",
+    "核对中国地方政府公示、中铝招标公告和 SMM 精矿周评，确认国内矿山扩建、试生产准备及海外货源招标。回溯 Jervois 投资决定、Grasberg 和 Kamoa-Kakula 矿山更新，能核实的相关决定及复产披露早于本周。"
+  ],
+  "copper_events": [
+    {
+      "id": "tuwu",
+      "date": "2026-11-16",
+      "title": "新疆土屋铜矿启动改扩建公众意见征询",
+      "fact": "哈密市伊州区发改委公示土屋铜矿改扩建社会稳定风险分析，11 月 16 日至 20 日征求意见。拟建规模为年采矿石 400 万吨，估算投资 24.84 亿元人民币，工程覆盖露天采剥和地下开拓。",
+      "sources": [
+        {
+          "name": "伊州区发展和改革委员会公示",
+          "url": "https://www.yizhou.gov.cn/xjhm/zcfgw/202611/a33fc441edc34ec882182106e2d1320d.shtml"
+        }
+      ]
+    },
+    {
+      "id": "rietberg",
+      "date": "2026-11-16",
+      "title": "南非 Rietberg 井下开拓抵达主矿体",
+      "fact": "Copper 360 披露，井下开拓于当地 11 月 9 日在 300 水平见主矿体，至公告已在矿化岩体内掘进 9 米。首批混合采样反算矿石含铜约 1.9%，矿山计划品位为 1.33%。代表性生产采样仍需数月。",
+      "sources": [
+        {
+          "name": "Copper 360 约翰内斯堡交易所披露",
+          "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=566435"
+        }
+      ]
+    },
+    {
+      "id": "mingomba",
+      "date": "2026-11-16",
+      "title": "赞比亚 ZCCM-IH 十年计划纳入 Mingomba 开发出资",
+      "fact": "ZCCM-IH 在当地 11 月 16 日发布 2026 至 2035 年战略，拟为 Mingomba 铜矿开发出资，并争取将持股从 20% 提高至 25%。约 27 亿美元为矿业、能源和贸易等业务的十年投资计划，资金拟经债务、股权和伙伴筹集。",
+      "sources": [
+        {
+          "name": "ZCCM-IH 十年战略原文",
+          "url": "https://zccm-ih.financifi.com/wp-content/uploads/2026/11/Approved-ZCCM-IH-10-YEAR-STRATEGIC-PLAN-FINAL-15_11_26_FINAL-AIM-JNR-SIGNED.pdf"
+        },
+        {
+          "name": "Lusaka Brief 股东日报道",
+          "url": "https://lusakabrief.com/news/zccm-ih-2026-2035-strategy-us-2-7-billion-us-7-billion-value-mingomba-25-percent-3022-mw-us-704-million-debt/"
+        }
+      ]
+    },
+    {
+      "id": "cobre-panama",
+      "date": "2026-11-17",
+      "title": "巴拿马政府授权就 Cobre Panamá 新协议谈判",
+      "fact": "总统穆利诺当地 11 月 16 日授权与矿企谈判，评估限定期限的复产安排并开展公众参与。First Quantum 确认将参与，商务部长称首轮会谈最早可于当地 11 月 23 日举行。任何协议须符合宪法和环保要求，并由矿企承担最终闭矿费用。现阶段按既有许可处理库存矿石，公司此前指引为 2026 年产铜 3 万至 4 万吨，库存矿预计可支撑处理至 2027 年中。",
+      "sources": [
+        {
+          "name": "巴拿马总统府公告",
+          "url": "https://www.presidencia.gob.pa/publicacion/gobierno-anuncia-inicio-de-conversaciones-con-minera-panama-para-explorar-un-acuerdo-en-beneficio-del-pais"
+        },
+        {
+          "name": "First Quantum 谈判公告",
+          "url": "https://www.globenewswire.com/news-release/2026/11/17/3404385/0/en/cobre-panam%C3%A1-update-commencement-of-formal-discussions-for-a-new-agreement.html"
+        },
+        {
+          "name": "Telemetro 对巴拿马商务部长的采访报道",
+          "url": "https://www.telemetro.com/nacionales/minera-panama-julio-molto-plantea-operacion-limitada-garantizar-cierre-definitivo-la-mina-n6098781/amp"
+        },
+        {
+          "name": "First Quantum 三季报库存矿处理指引",
+          "url": "https://www.first-quantum.com/news/first-quantum-minerals-reports-third-quarter-2026-results/"
+        }
+      ]
+    },
+    {
+      "id": "gabriela-mistral",
+      "date": "2026-11-17",
+      "title": "智利 Gabriela Mistral 延寿通过环境评审",
+      "fact": "安托法加斯塔环境评审委员会当地 11 月 16 日通过 Codelco 的矿山延寿和供水转换方案。方案拟自 2028 年起延续运营至 2055 年，估算投资 8.68 亿美元，阴极铜设计产能为每年 15 万吨。正式环境决议待签发，投资还需公司审批。",
+      "sources": [
+        {
+          "name": "智利 SEA 评审议程",
+          "url": "https://www.sea.gob.cl/en/tce/tabla-comision-evaluacion-220"
+        },
+        {
+          "name": "SEIA 案卷审批状态",
+          "url": "https://ambihub.cl/seia/proyecto/2163929543"
+        },
+        {
+          "name": "Energía Futura 审批与产能报道",
+          "url": "https://energiafutura.cl/noticias/codelco-obtiene-aprobacion-ambiental-para-gabriela-mistral-hasta-2055-y-dejara-el-agua-continental-en-2035"
+        },
+        {
+          "name": "Portal Minero 项目报道",
+          "url": "https://www.portalminero.com/codelco-proyecta-continuidad-de-gabriela-mistral-hasta-2055-con-inversion-de-us868-millones"
+        }
+      ]
+    },
+    {
+      "id": "haib",
+      "date": "2026-11-17",
+      "title": "纳米比亚 Haib 铜矿公布预可研",
+      "fact": "Koryx 预可研给出的 24 年矿山寿命内，首十年规划年均产可支付铜 13 万吨，全寿命年均为 10.5 万吨，初始资本开支约 20.6 亿美元。公司以 2027 年中取得关键许可、年底启动前期工程和 2028 年一季度启动主体建设为目标。",
+      "sources": [
+        {
+          "name": "Koryx 预可研公告",
+          "url": "https://koryxcopper.com/koryx-copper-announces-pre-feasibility-results-for-the-haib-copper-project-southern-namibia/"
+        }
+      ]
+    },
+    {
+      "id": "capricorn-copper",
+      "date": "2026-11-17",
+      "title": "澳大利亚 Capricorn Copper 尾矿库获州级初步批准",
+      "fact": "29Metals 披露昆士兰州初步同意修改环保许可，涵盖复产所需的 3 号尾矿库及配套设施，设有 20 个工作日的异议期。公司拟在 2026 年底前完成复产可研、答复联邦部门问询，并在 2027 年招标建设尾矿库和水处理厂。",
+      "sources": [
+        {
+          "name": "29Metals 澳交所公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076ntqshjhjj70.pdf"
+        }
+      ]
+    },
+    {
+      "id": "golden-grove",
+      "date": "2026-11-17",
+      "title": "澳大利亚 Golden Grove 十月采矿量创三年多新高",
+      "fact": "29Metals 披露，Gossan Hill 增加矿石来源，Xantho Extended 恢复采矿。10 月实际采矿 15.6 万吨矿石，9 月为 14.8 万吨。10 月选厂处理速度折年率为 160 万吨矿石。公司仍以年底前交付 Oizon 首批产出和 Gossan Valley 首批开发矿石为目标。",
+      "sources": [
+        {
+          "name": "29Metals 澳交所公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076ntqshjhjj70.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hongnipo",
+      "date": "2026-11-17",
+      "title": "四川红泥坡铜矿招标试生产采掘服务",
+      "fact": "凉山矿业公开招标井下采掘和供矿服务，计划供矿 20 万吨，工期自合同签订起至 2027 年 4 月 30 日。矿山采选设计规模为每日 6,000 吨、每年 198 万吨矿石。",
+      "sources": [
+        {
+          "name": "中铝集团招标公告",
+          "url": "https://zb.chinalco.com.cn/zbxx/001002/001002002/20261117/a496809d-516f-4313-98ee-b2610769c274.html"
+        }
+      ]
+    },
+    {
+      "id": "al-wash-hi-majaza",
+      "date": "2026-11-17",
+      "title": "阿曼 Al Wash-hi Majaza 披露两批铜精矿发运",
+      "fact": "Alara 同日披露第 69 批和第 70 批精矿分别于当地 11 月 13 日、15 日离开苏哈尔港。两批分别约 1,313 和 1,316 湿吨精矿，各含铜约 257 吨，合计约 514 吨含铜。",
+      "sources": [
+        {
+          "name": "Alara 第 69 批发运公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pdtv7mx46lv.pdf"
+        },
+        {
+          "name": "Alara 第 70 批发运公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pr506hj6bj7.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gediktepe",
+      "date": "2026-11-17",
+      "title": "土耳其 Gediktepe 爬坡期间完成债券配售",
+      "fact": "ACG Metals 宣布完成 3.25 亿美元债券配售，预计 12 月 1 日前后交割，取决于先决条件能否满足。净款拟用于赎回原 2 亿美元债券及相关款项、支付资本开支和一般公司用途。Gediktepe 已于 8 月 31 日产出首批铜精矿，仍在爬坡。",
+      "sources": [
+        {
+          "name": "ACG 债券配售公告",
+          "url": "https://acgmetals.com/acg-completes-usd-325-million-bond-placement/"
+        },
+        {
+          "name": "ACG 首批铜精矿公告",
+          "url": "https://acgmetals.com/first-copper-concentrate-production/"
+        }
+      ]
+    },
+    {
+      "id": "highland-valley",
+      "date": "2026-11-17",
+      "title": "加拿大 Highland Valley 罢工延续，新增替工申诉",
+      "fact": "不列颠哥伦比亚省最高法院当地 11 月 16 日听取 Vancouver Wharves 码头运营方的禁令申请。运营方称此前至少一艘船未能按时靠泊装货。矿工工会当地 11 月 18 日确认新增替工申诉，20 日称谈判仍未重启。矿山维持低负荷运行，减产与延发吨数未公布。",
+      "sources": [
+        {
+          "name": "Courthouse News 码头禁令听证报道",
+          "url": "https://www.courthousenews.com/british-columbia-steelworkers-claim-injunction-against-picketing-outside-courts-jurisdiction/"
+        },
+        {
+          "name": "CFJC Today 对工会的采访",
+          "url": "https://cfjctoday.com/2026/11/18/striking-hvc-workers-welcome-lrb-ruling-over-replacement-workers-additional-complaints-filed/"
+        },
+        {
+          "name": "Castanet 11 月 20 日现场跟进",
+          "url": "https://www.castanetkamloops.net/edition/news-story-638423-48-.htm"
+        },
+        {
+          "name": "SMM 核查矿山运行和码头发运",
+          "url": "https://news.metal.com/newscontent/S52RO32DRKPQM6S7YIGXYO7DC7XLPAM3QHZTQPA-hvc-copper-mine-strike-enters-fourth-week-disrupting-shipments-at-north-vancouver-terminal-smm-analysis"
+        }
+      ]
+    },
+    {
+      "id": "kghm-poland",
+      "date": "2026-11-18",
+      "title": "KGHM 波兰自产精矿含铜低于上年同期",
+      "fact": "KGHM 披露，波兰业务 2026 年前九个月精矿实际含铜产量为 30.06 万吨，同比下降 1.3%，主要因选厂矿石处理量下降。三季度为 9.73 万吨，二季度为 10.08 万吨。",
+      "sources": [
+        {
+          "name": "KGHM 三季度报告第 3.8.1 节",
+          "url": "https://kghm.com/sites/default/files/2026-11/Consolidated%20quarterly%20report%20KGHM%20Group%20QSr_3_2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "robinson",
+      "date": "2026-11-18",
+      "title": "美国 Robinson 季度应付铜回升，前九个月仍同比下降",
+      "fact": "KGHM 披露，Robinson 三季度实际产出可支付铜 9,300 吨，二季度为 8,500 吨。2026 年前九个月累计 2.70 万吨，同比减少 29.7%。公司指出 Liberty 采坑矿石条件较上年同期使用的 Ruth West 5 采坑差，铜回收率和矿石处理量也下降。",
+      "sources": [
+        {
+          "name": "KGHM 三季度报告第 3.8.2 节",
+          "url": "https://kghm.com/sites/default/files/2026-11/Consolidated%20quarterly%20report%20KGHM%20Group%20QSr_3_2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sierra-gorda",
+      "date": "2026-11-18",
+      "title": "智利 Sierra Gorda 三季度产铜回升",
+      "fact": "KGHM 披露，Sierra Gorda 2026 年三季度实际产出可支付铜 4.16 万吨，二季度为 3.55 万吨，上年三季度为 4.08 万吨，均为矿山 100% 口径。前九个月累计 11.46 万吨，同比下降 2.8%，受上半年天气停工、设备检修以及处理量和回收率偏低影响。",
+      "sources": [
+        {
+          "name": "KGHM 三季度报告第 3.8.3 节",
+          "url": "https://kghm.com/sites/default/files/2026-11/Consolidated%20quarterly%20report%20KGHM%20Group%20QSr_3_2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "peru-september",
+      "date": "2026-11-18",
+      "title": "秘鲁九月矿产铜同比下降 8.9%",
+      "fact": "秘鲁能源和矿业部当地 11 月 17 日发布初步统计。9 月实际矿产铜 219,617 公吨，按含铜量计，同比下降 8.9%。其中 Antamina 产铜 31,365 公吨，同比下降 29.7%。全国前九个月累计 2,049,522 公吨，同比增加 0.03%。",
+      "sources": [
+        {
+          "name": "LATAM Mining 核对初步统计及发布时间",
+          "url": "https://www.latam-mining.com/peru-inversion-minera-septiembre-2026-cobre/"
+        },
+        {
+          "name": "Minería Perú 转述矿业部矿山明细",
+          "url": "https://mineriaperu.com/2026/11/produccion-de-cobre-cae-8-9-en-septiembre-y-solo-antamina-con-un-alza-de-36-sostiene-el-acumulado-del-ano/"
+        }
+      ]
+    },
+    {
+      "id": "quebradona",
+      "date": "2026-11-18",
+      "title": "哥伦比亚 Quebradona 披露获批后的建设投入计划",
+      "fact": "AngloGold Ashanti 首席执行官表示，如取得环境许可，拟在 Quebradona 开工后的头两年各投资约 10 亿美元，矿山预计峰值年产铜约 8 万吨。项目公司 11 月 20 日确认仍在开展新环境影响评价所需的监测。",
+      "sources": [
+        {
+          "name": "Blu Radio 对 AngloGold Ashanti 首席执行官的采访",
+          "url": "https://www.bluradio.com/economia/usd-2-000-millones-para-jerico-asi-sera-inversion-de-anglogold-ashanti-en-cobre-y-oro-en-quebradona-so35"
+        },
+        {
+          "name": "AngloGold Ashanti 哥伦比亚项目说明",
+          "url": "https://anglogoldashanticolombia.com/comunicado-de-prensa-6/12221/"
+        }
+      ]
+    },
+    {
+      "id": "ministro-hales",
+      "date": "2026-11-18",
+      "title": "智利监管机构就 Ministro Hales 主破碎机排放提起程序",
+      "fact": "智利环境监管机构对 Codelco 的 Ministro Hales 矿立案，指主破碎机缺少许可要求的袋式过滤系统，且所列月份的除尘效率低于承诺的 75%。截至周末，案卷列为进行中，临时措施栏为空。",
+      "sources": [
+        {
+          "name": "智利环境监管局案卷 D-266-2026",
+          "url": "https://snifa.sma.gob.cl/Sancionatorio/Ficha/4730"
+        }
+      ]
+    },
+    {
+      "id": "sagasca",
+      "date": "2026-11-20",
+      "title": "智利 Sagasca 复产和延寿方案通过环境评审",
+      "fact": "塔拉帕卡环境评审委员会当地 11 月 19 日通过 Haldeman 的方案，预计投资 6,300 万美元并延长项目寿命 21 年。Longacho 地下矿规划最高月采矿石 11.1 万吨，拟利用既有设施生产阴极铜。",
+      "sources": [
+        {
+          "name": "SEIA 案卷审批状态",
+          "url": "https://ambihub.cl/seia/proyecto/2165193224"
+        },
+        {
+          "name": "REDIMIN 审批与采矿规模报道",
+          "url": "https://www.redimin.cl/comision-ambiental-de-tarapaca-aprueba-proyecto-de-us-63-millones-para-reactivar-la-mina-sagasca"
+        }
+      ]
+    },
+    {
+      "id": "viscaria",
+      "date": "2026-11-20",
+      "title": "瑞典 Viscaria 铜矿签订 Narvik 长期发运协议",
+      "fact": "Viscaria 与挪威 Narvik 港及码头运营商签约，落实建站用地和装卸运营安排。设施拟服务每年最多约 12 万吨铜精矿的铁路与海运转运。公司计划 2028 年恢复生产，满产目标约 2.6 万吨铜金属每年。",
+      "sources": [
+        {
+          "name": "Viscaria 长期发运协议公告",
+          "url": "https://www.viscaria.com/en/viscaria-signs-long-term-agreements-for-shipping-solution-via-narvik/"
+        },
+        {
+          "name": "Viscaria 矿山设计产量",
+          "url": "https://www.viscaria.com/en/the-operation/viscaria/"
+        }
+      ]
+    },
+    {
+      "id": "cuajone",
+      "date": "2026-11-20",
+      "title": "秘鲁 Cuajone 十二月拟发运货源进入招标",
+      "fact": "SMM 周评记录，一批计划于 2026 年 12 月装运的 Cuajone 铜精矿约 1 万吨，11 月 20 日截标。报道未披露成交或湿干基口径。",
+      "sources": [
+        {
+          "name": "SMM 铜精矿现货周评",
+          "url": "https://news.metal.com/newscontent/G3SHKUC6I6KKJMIP7SB4VBGCUGWX7O33B5UY5HI-smelter-demand-for-nearby-cargoes-falls-steadily-with-the-imported-copper-concentrate-index-continuing-to-recover-smm-copper-concentrate-spot-weekly-review"
+        }
+      ]
+    },
+    {
+      "id": "mazoon",
+      "date": "2026-11-21",
+      "title": "阿曼 Mazoon 铜矿建设接近完成",
+      "fact": "阿曼矿业开发公司首席执行官向阿曼通讯社表示，预计 2027 年一季度完成建设并启动运营。项目包括六座露天矿，设计年产铜精矿约 11.5 万吨，精矿铜品位最高约 21.5%。",
+      "sources": [
+        {
+          "name": "Times of Oman 刊发阿曼通讯社采访",
+          "url": "https://m.timesofoman.com/article/179421-omr183mn-mazoon-copper-project-to-begin-operations-in-early-2027"
+        },
+        {
+          "name": "阿曼矿业开发公司 2025 年报设计口径",
+          "url": "https://www.mdo.om/uploads/publications/Report_EN%2025.3.2026-690803759.pdf"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "短期精矿供给仍受 Highland Valley 低负荷约束",
+      "text": "Highland Valley 低负荷运行，发运曾受码头纠纷拖延。增量取决于劳资双方恢复谈判、矿山复工和码头交付正常化，实际损失还无法量化。阿曼 Majaza 两批合计约 514 吨含铜属于本周披露的已发运货物。Cuajone 十二月货源仍须完成招标及装船。",
+      "event_ids": [
+        "highland-valley",
+        "al-wash-hi-majaza",
+        "cuajone"
+      ]
+    },
+    {
+      "title": "矿山实际产出在不同地区分化",
+      "text": "秘鲁九月矿产铜同比减少。KGHM 波兰精矿含铜和美国 Robinson 可支付铜的前九个月产出同比下降。智利 Sierra Gorda 和美国 Robinson 三季度环比回升，澳洲 Golden Grove 十月采矿量已上升。后续铜产出的改善取决于处理量、品位和回收率。Ministro Hales 的矿山供应影响取决于监管处置和设备整改安排。",
+      "event_ids": [
+        "peru-september",
+        "kghm-poland",
+        "robinson",
+        "sierra-gorda",
+        "golden-grove",
+        "ministro-hales"
+      ]
+    },
+    {
+      "title": "巴拿马、智利和澳洲的复产时间仍取决于审批与工程",
+      "text": "巴拿马现有库存矿预计可处理至 2027 年中，新采矿须达成合规协议并履行环保和公众参与程序。Sagasca 通过评审后，未来阴极铜恢复依赖井下开采与浸出电积设施修复。Capricorn Copper 仍需走完异议和联邦审批程序、落实资金并建设尾矿库和水处理设施。",
+      "event_ids": [
+        "cobre-panama",
+        "sagasca",
+        "capricorn-copper"
+      ]
+    },
+    {
+      "title": "近端新增矿石与精矿取决于试生产和爬坡",
+      "text": "Mazoon 目标在 2027 年一季度启动，精矿供给取决于工程完工、调试和后续爬坡。红泥坡试生产供矿拟在 2027 年 4 月底前执行，取决于签约和采掘进度。Rietberg 已见主矿体，后续供矿要看开拓进度和采样实绩。Gediktepe 已产过精矿，稳定增产仍取决于爬坡表现，债券资金须待交割及解付。",
+      "event_ids": [
+        "mazoon",
+        "hongnipo",
+        "rietberg",
+        "gediktepe"
+      ]
+    },
+    {
+      "title": "2028 年及以后的供给取决于投资、建设和许可",
+      "text": "Gabriela Mistral 延寿有望保住 2028 年后的既有产出，取决于投资审批和供水转换。Viscaria 已落实发运协议，仍须完成矿山和港口设施建设才能形成精矿供给。Haib 需完成可研、许可和融资，Quebradona 需先取得环境许可。Mingomba 出资计划和土屋改扩建仍须兑现资金、审批及工程安排。",
+      "event_ids": [
+        "gabriela-mistral",
+        "viscaria",
+        "haib",
+        "quebradona",
+        "mingomba",
+        "tuwu"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "nyanzaga-gold",
+      "date": "2026-11-16",
+      "title": "坦桑尼亚 Nyanzaga 选厂接收首批矿石",
+      "fact": "Perseus 已向选厂投入首批矿石，尾矿设施已建成，电网接入进入施工收尾。公司目标为 2027 年初浇铸首批黄金。",
+      "sources": [
+        {
+          "name": "Engineering News 核实 Perseus 调试更新",
+          "url": "https://www.engineeringnews.co.za/article/perseus-reaches-significant-commissioning-milestone-at-nyanzaga-2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "bankan-gold",
+      "date": "2026-11-17",
+      "title": "几内亚 Bankan 和 Mansounia 获工业开采许可",
+      "fact": "PDI Gold 获准在 Bankan 建设矿山及在 Kiniéro 的 Mansounia 矿床开展采矿。Bankan 可研规划 12 年矿寿内年均产金约 25 万金衡盎司。",
+      "sources": [
+        {
+          "name": "PDI Gold 澳交所公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p4lscbplxjj.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hillgrove-gold",
+      "date": "2026-11-17",
+      "title": "澳大利亚 Hillgrove 交付首批金精矿",
+      "fact": "Larvotto 向 Glencore 交付首批共 136 吨金精矿，公司预计 11 月下旬首次浇铸合质金，设计年产金约 4.05 万金衡盎司。",
+      "sources": [
+        {
+          "name": "Larvotto 澳交所公告",
+          "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p5gtgvj7r8j.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bombore-gold",
+      "date": "2026-11-17",
+      "title": "布基纳法索 Bomboré 硬岩扩建二期 A 段基本完工",
+      "fact": "Orezone 披露，氧气厂已于 10 月投运，浓密机于 11 月进入调试并开始运行，硬岩选厂二期 A 段已基本完工。",
+      "sources": [
+        {
+          "name": "Orezone 三季度运营公告",
+          "url": "https://orezone.com/press-releases/orezone-gold-reports-third-quarter-2026-results/"
+        }
+      ]
+    },
+    {
+      "id": "kurmuk-gold",
+      "date": "2026-11-18",
+      "title": "埃塞俄比亚 Kurmuk 进入电网稳压调试",
+      "fact": "电力承包商已开始安装和调试稳压系统。Allied Gold 预计 12 月开始售金，并于 2026 年底前实现商业生产。",
+      "sources": [
+        {
+          "name": "Allied Gold 运营公告",
+          "url": "https://www.globenewswire.com/news-release/2026/11/18/3405553/0/en/allied-gold-provides-update-on-full-power-availability-at-kurmuk-advances-toward-commercial-production-and-progresses-tsenge-areas-toward-development.html"
+        }
+      ]
+    },
+    {
+      "id": "canadian-malartic-gold",
+      "date": "2026-11-18",
+      "title": "加拿大 Canadian Malartic 披露扩产计划",
+      "fact": "Agnico Eagle 在资本市场日公布 Canadian Malartic 到 2033 年达到年产约 100 万金衡盎司黄金的方案，取决于 Odyssey 第二竖井、Marban 等新增矿源落地。",
+      "sources": [
+        {
+          "name": "Agnico Eagle 资本市场日演示材料",
+          "url": "https://s205.q4cdn.com/243646470/files/doc_presentation/2026/2026-Capital-Markets-Day-FINAL.pdf"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-11-23T11:35:30+08:00"
+}
