@@ -1,0 +1,257 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "coverage": [
+    "按北京时间 2026 年 11 月 23 日至 29 日全周检索主要产铜地区公开资料，核对矿企官方公告、智利 Codelco 与 SERNAGEOMIN 披露、巴拿马工商部（MICI）公告、Entrée Resources 公告、澳交所及多交所监管发布与主流中英文矿业报道，并逐条核对原文发布时间、产量、指引及口径。",
+    "直接调用 SMM 公开历史接口（产品 201910240001）与产品接口，并交叉核对 11 月 27 日 SMM 铜精矿现货周评转载全文，确认本期周度进口铜精矿指数、港口库存与现货成交记录。",
+    "回溯排查周内二次报道或转述线索：中色卢安夏新矿累计抽排水与穆南混合井永久井架进展原文发布于 10 月 26 日，Silvercorp El Domo 预算更新发布于 11 月 4 日，Cochilco 2026 年智利产量预测发布于 8 月 11 日，Antofagasta Nueva Centinela 90% 进度口径截至 11 月 17 日，Orion Minerals Prieska 首笔提款及美国 Permitting Council 对 Lemhi 金矿纳入 FAST-41 均早于本周，均予剔除。另追踪加拿大 Highland Valley 罢工，本周仅见 11 月 26 日温哥华总部集会，未出现新的矿山复工、谈判或法院裁定进展；刚果（金）ARECOMS 公告仅暂停钴出口、印尼 70% 矿业收益方案仍处未定稿讨论阶段、巴基斯坦山达克铜矿冶炼厂转炉自动化改造未量化新增矿产供给，均未计入铜矿供给事件。"
+  ],
+  "copper_events": [
+    {
+      "id": "copper-sa",
+      "date": "2026-11-23",
+      "title": "BHP 披露南澳铜业务分阶段扩产路线图，目标 2040 年年产铜约 65 万吨",
+      "fact": "BHP 在当地 11 月 23 日南澳铜业务投资者调研中披露扩产方案，整合 Olympic Dam 矿山及冶炼综合体、Carrapateena、Prominent Hill 以及更名为 Ankata 的原 Oak Dam 矿床。公司计划投入 136 亿至 174 亿美元，引入崩落法井下开采与两段冶炼工艺，一期目标到 2035 年将铜年产量提升至约 50 万吨，二期目标到 2040 年提升至约 65 万吨（约为现有水平两倍）。首批项目最终投资决定（FID）预计在 2027 年上半年作出，落地仍取决于水电配套（含规划中的 Cape Hardy 日产 260 兆升海水淡化厂）及审批。",
+      "sources": [
+        {
+          "name": "MINING.COM 报道 BHP 南澳铜业务投资者调研与扩产路线图",
+          "url": "https://www.mining.com/bhp-bets-17-4b-on-doubling-south-australian-copper-output/"
+        },
+        {
+          "name": "The Star 刊发路透社 BHP 南澳扩产报道",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/24/bhp-unveilsplan-to-doublesouth-australiancopper-output"
+        }
+      ]
+    },
+    {
+      "id": "cobre-panama",
+      "date": "2026-11-23",
+      "title": "巴拿马政府与 Minera Panamá 举行首轮会谈，矿企接受五项前提条件",
+      "fact": "巴拿马工商部、经济财政部和环境部组成的跨部门委员会当地 11 月 23 日与 First Quantum 子公司 Minera Panamá 举行首轮正式会谈。矿企正式接受政府提出的五项前提条件，包括承认矿产资源归国家所有、为巴拿马创造最大经济和就业利益、维护国家主权、执行最高环保标准及遵守宪法与法律。巴拿马工商部强调本次会谈不构成对矿山未来的决定，旨在依据《埃斯卡苏协定》启动公众参与与信息公开程序；工商部长表示若协议条件满足，预计在 2027 年一季度前提供进展更新，目前仍未批准恢复采矿。",
+      "sources": [
+        {
+          "name": "巴拿马工商部（MICI）首轮正式会谈公告",
+          "url": "https://mici.gob.pa/2026/11/23/reunion-oficial-entre-la-comision-interministerial-y-representantes-de-minera-panama/"
+        },
+        {
+          "name": "MINING.COM 报道首轮会谈与前提条件",
+          "url": "https://www.mining.com/panama-first-quantum-begin-talks-on-giant-copper-mines-reopening/"
+        }
+      ]
+    },
+    {
+      "id": "kansanshi",
+      "date": "2026-11-25",
+      "title": "赞比亚 Kansanshi 铜矿堆场发生致命事故，事故区域暂停作业",
+      "fact": "First Quantum 当地 11 月 24 日（北京时间 11 月 25 日）公告，赞比亚 Kansanshi 铜矿一处独立低品位矿石堆场发生事故，致一名承包商员工死亡。公司已立即封锁现场并暂停事故区域作业，正配合赞比亚矿产监管委员会及相关部门开展调查。公告未宣布全矿停产，亦未披露产量损失或调整指引；公司 2026 年三季报对 Kansanshi 的全年铜产量指引为 17.5 万至 18.5 万吨（含铜金属口径）。",
+      "sources": [
+        {
+          "name": "First Quantum 官方事故公告",
+          "url": "https://www.first-quantum.com/news/first-quantum-reports-fatality-at-kansanshi-2/"
+        },
+        {
+          "name": "First Quantum 2026 年三季报（Kansanshi 全年指引口径）",
+          "url": "https://www.first-quantum.com/news/first-quantum-minerals-reports-third-quarter-2026-results/"
+        }
+      ]
+    },
+    {
+      "id": "panguna",
+      "date": "2026-11-25",
+      "title": "巴布亚新几内亚传统土地所有者申请禁令阻挠 Panguna 铜金矿重启",
+      "fact": "巴布亚新几内亚布干维尔 Bakoringku 氏族酋长 Beverly Bakaori 代表五个当地氏族及合资实体 Panguna Newco（获 Numa Numa Resources 支持）向法院申请禁令，挑战布干维尔自治政府向印度 Lloyds Metals & Energy 等方授予 Panguna 铜金矿 25 年采矿租约的合法性，要求阻止推进采矿并移交矿权控制权。该矿自 1989 年关闭至今，剩余储量估计含铜约 530 万吨、黄金约 1,930 万金衡盎司。",
+      "sources": [
+        {
+          "name": "MINING.COM 刊发彭博社关于 Panguna 禁令诉讼报道",
+          "url": "https://www.mining.com/web/papua-new-guinea-clan-chiefs-seek-to-block-massive-copper-mine/"
+        }
+      ]
+    },
+    {
+      "id": "marimaca-mod",
+      "date": "2026-11-26",
+      "title": "智利 Marimaca 氧化铜矿获 4.5 亿美元融资投委会批准及采矿方法行业许可",
+      "fact": "Marimaca Copper 当地 11 月 24 日披露，其智利子公司已获 Sprott Resource Lending 投资委员会批准并签署条款书，拟获取最高 4.5 亿美元融资方案（含最高 4.25 亿美元项目融资额度及最高 2,500 万美元股权投资），仍待尽职调查、正式协议及放款先决条件满足。当地 11 月 26 日，公司再获智利国家地质矿业局（SERNAGEOMIN）颁发的采矿方法行业许可（Método de Explotación de Minas），叠加 2025 年 11 月取得的环境批准（RCA），已获准启动场地平整和大宗土方等前期建设工程；全面施工仍需董事会作出最终投资决定（FID）。",
+      "sources": [
+        {
+          "name": "Marimaca Copper 获 Sprott 融资投委会批准公告（ACCESS Newswire）",
+          "url": "https://www.morningstar.com/news/accesswire/1256400msn/marimaca-copper-secures-investment-committee-approval-for-us450-million-financing-package-from-sprott-to-support-mod-project-development"
+        },
+        {
+          "name": "Marimaca Copper 获 SERNAGEOMIN 采矿方法行业许可公告（ACCESS Newswire）",
+          "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/marimaca-receives-sectorial-permit-for-mod-construction-1257044"
+        }
+      ]
+    },
+    {
+      "id": "tucuma",
+      "date": "2026-11-27",
+      "title": "巴西 Tucumã 铜矿因强降雨接触水溢流全面暂停采矿与选矿",
+      "fact": "Ero Copper 当地 11 月 26 日晚公告，遵照巴西帕拉州环境与可持续发展秘书处（SEMAS）通知，全面暂停 Tucumã 铜矿采矿与选矿作业。矿区 11 月前 20 天录得约 275 毫米强降雨（较往年 11 月全月均值高约 170%，峰值超 70 毫米/小时），导致地表接触水集水坑发生两次局部溢流，监管部门在周边水样中检出异常 pH 值；SEMAS 最初仅要求暂停采矿，随后采选作业全面停产，相关罚款约 290 万美元。公司正准备提交最终整改方案，复产须待 SEMAS 审查批准，尚未披露复产时间或调整指引。据公司 2026 年三季度 MD&A，Tucumã 前九个月实际产精矿含铜 26,383 吨，停产前 2026 年全年指引为 32,500 至 37,500 吨。",
+      "sources": [
+        {
+          "name": "MINING.COM 报道 Ero Copper Tucumã 全面停产",
+          "url": "https://www.mining.com/ero-copper-halts-brazil-mine-after-water-overflows/"
+        },
+        {
+          "name": "Investing News Network 核对 Ero Copper 停产公告详情",
+          "url": "https://investingnews.com/ero-copper-halts-tucuma-mine/"
+        },
+        {
+          "name": "Ero Copper 2026 年三季度 MD&A（Tucumã 实际产量与指引口径）",
+          "url": "https://filemanager-cdn.mziq.com/published/1951db45-c927-4b21-b514-7cb902782309/df08454c-a8b2-4b77-9f7f-00bb3cebd9d4"
+        }
+      ]
+    },
+    {
+      "id": "asmara-spot",
+      "date": "2026-11-27",
+      "title": "厄立特里亚 Asmara 十二月发运铜精矿录得现货成交",
+      "fact": "SMM 11 月 27 日铜精矿现货周评记录，本周有贸易商向冶炼厂销售 1 万吨计划于 2026 年 12 月发运的 Asmara 铜精矿，成交价为指数加 10 至 15 美元/干吨，并搭配 1 万吨 2027 年一季度发运的干净矿（成交价为指数平）；报道未披露湿干基口径。同日周评录得中国十一港铜精矿库存 73.77 万实物吨，环比增加 1.82 万实物吨。",
+      "sources": [
+        {
+          "name": "SMM 11 月 27 日铜精矿现货周评（搜狐财经转载全文）",
+          "url": "https://www.sohu.com/a/1107289603_122014422"
+        }
+      ]
+    },
+    {
+      "id": "oyu-tolgoi-entree",
+      "date": "2026-11-27",
+      "title": "蒙古 Oyu Tolgoi 合资矿区设定 2027 年一季度矿权谈判目标期",
+      "fact": "Entrée Resources 当地 11 月 27 日公告，公司于 11 月 9 日至 10 日与蒙古国新组建的政府工作组会谈，就 Shivee Tolgoi 和 Javkhlant 两项采矿许可证未决事项达成四点谈判框架，双方将尽合理努力在 2027 年一季度内完成谈判（未达成可协商延期），并确认蒙古国议会依法有权决定国家持股比例或以特别权利金替代。公司下一步将提交修订方案，以推动矿权依法转让至 Oyu Tolgoi LLC，从而恢复 Shivee Tolgoi 矿权区内一期工程（Lift 1）井下开拓与采矿作业。",
+      "sources": [
+        {
+          "name": "Entrée Resources 官方公告",
+          "url": "https://www.entreeresourcesltd.com/news/index.php?content_id=439"
+        }
+      ]
+    },
+    {
+      "id": "codelco-9m",
+      "date": "2026-11-28",
+      "title": "智利 Codelco 前九个月自产铜同比下降 9% 至 85.3 万吨",
+      "fact": "智利国家铜业公司（Codelco）当地 11 月 27 日（北京时间 11 月 28 日）披露 2026 年前三季度业绩：1 至 9 月自有矿山实际产铜 85.3 万吨（精铜含铜量），较上年同期的 93.7 万吨减少 8.4 万吨（降 9%）；计入在 El Abra（49%）、Anglo American Sur（20%）和 Quebrada Blanca（10%）少数股权的权益总产量为 93.3 万吨，同比减少 8.3 万吨（上年同期 101.6 万吨）。减产主要源于 El Teniente（2025 年事故后部分区域因安全受限，同比减 4.01 万吨、降 17.1%）、Ministro Hales（地质模型调整及第 8 阶段品位枯竭，减 3.42 万吨、降 32.4%）、Chuquicamata（井下运输系统大修及过滤厂、冶炼厂运营困难，减 2.1 万吨、降 12.4%）和 Gabriela Mistral（减 2,100 吨）；Salvador 在 Rajo Inca 投运后微增，Andina 与 Radomiro Tomic 各增约 4%。公司同期对 Chuquicamata、Salvador 和 Gabriela Mistral 计提 48.2 亿美元非现金资产减值；此前本月已将 2026 年全年自产铜指引由 134 万吨下调至略高于 120 万吨。",
+      "sources": [
+        {
+          "name": "Codelco 2026 年前三季度官方业绩公告",
+          "url": "https://www.codelco.com/prensa/2026/codelco-aumenta-sus-aportes-al-fisco-en-57-y-realiza-ajuste-contable"
+        },
+        {
+          "name": "MINING.COM 刊发路透社 Codelco 业绩与指引报道",
+          "url": "https://www.mining.com/web/codelco-swings-to-1-4-billion-nine-month-loss-after-asset-writedowns/"
+        },
+        {
+          "name": "REDIMIN 核对 Codelco 矿山明细与减值数据",
+          "url": "https://www.redimin.com/mining-stocks/codelco-lifts-chile-payments-57-as-us-4-82bn-asset-write-down-hits-results/"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "巴西 Tucumã 全面停产与赞比亚 Kansanshi 局部停工抬升四季度即期扰动",
+      "text": "Tucumã 已全面暂停采选作业，对照前九个月 26,383 吨实际产出及 32,500 至 37,500 吨全年指引，若停产延续至 12 月将直接压缩四季度巴西精矿供应，复产时点取决于 SEMAS 对最终整改方案的技术审查与批准。Kansanshi 目前仅暂停事故堆场局部区域，尚未宣布全矿停产或调整 17.5 万至 18.5 万吨全年指引，但需跟踪赞比亚矿产监管委员会调查进展。现货侧 Asmara 12 月发运 1 万吨货源搭配明年一季度干净矿录得成交，同时中国十一港库存环比增至 73.77 万实物吨，显示近月货源仍在流转消化。",
+      "event_ids": [
+        "tucuma",
+        "kansanshi",
+        "asmara-spot"
+      ]
+    },
+    {
+      "title": "Codelco 前九个月自产铜同比减少 8.4 万吨，确认智利主力老矿供给承压",
+      "text": "Codelco 1 至 9 月自产铜同比减少 8.4 万吨（权益总产量同比减少 8.3 万吨），El Teniente 安全受限、Ministro Hales 品位枯竭与地质模型调整、Chuquicamata 运输大修及选冶扰动已兑现为实际减量。结合全年自产指引下调至略高于 120 万吨，后续智利国有矿山供给修复仍取决于受限采区恢复、Rajo Inca 采掘序列爬坡与选冶稳定运行。",
+      "event_ids": [
+        "codelco-9m"
+      ]
+    },
+    {
+      "title": "巴拿马、蒙古与巴新矿权谈判或诉讼决定存量大型矿山复产与接续节奏",
+      "text": "Cobre Panamá 首轮会谈落地且矿企接受五项前提条件，但政府尚未批准复产，仍须经过公众参与、宪政合规审查及国际仲裁解决，短期不会形成采矿增量。Oyu Tolgoi 合资矿区将矿权谈判目标期定于 2027 年一季度，Shivee Tolgoi 矿权区 Lift 1 井下开拓与采矿能否恢复取决于蒙古国议会持股或权利金方案及矿权转让落地。Panguna 面临传统土地所有者禁令诉讼，进一步拉长这座长期停产大型铜金矿重启的不确定性。",
+      "event_ids": [
+        "cobre-panama",
+        "oyu-tolgoi-entree",
+        "panguna"
+      ]
+    },
+    {
+      "title": "智利 Marimaca 推进前建与 BHP 南澳扩产路线图指向中长期新增供给",
+      "text": "Marimaca 氧化铜矿周内同步取得 4.5 亿美元融资投委会批准和采矿方法行业许可，可先行开展场地平整与土方工程，但全面建矿及后续阴极铜投产仍取决于尽职调查、正式签约与董事会 FID。BHP 南澳铜业务明确 2035 年 50 万吨、2040 年 65 万吨的远期扩产路径，属中长期远端供给增量，实际兑现取决于 2027 年上半年首批 FID、海水淡化等水电基础设施落实及资本开支审批。",
+      "event_ids": [
+        "marimaca-mod",
+        "copper-sa"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "springpole-gold",
+      "date": "2026-11-23",
+      "title": "加拿大 Springpole 金矿获安大略省环评批准",
+      "fact": "First Mining Gold 当地 11 月 23 日公告，安大略省红湖东北的 Springpole 金矿获省级环境评估（EA）批准，叠加 2026 年 6 月取得的联邦环评批准，已完成主要环评阶段。项目拥有控制资源量黄金 480 万金衡盎司，下一步将推进可研完成和建设决策。",
+      "sources": [
+        {
+          "name": "First Mining Gold 官方公告（PDF）",
+          "url": "https://www.firstmininggold.com/_resources/news/nr-20261123.pdf"
+        }
+      ]
+    },
+    {
+      "id": "redwing-gold",
+      "date": "2026-11-24",
+      "title": "津巴布韦 Redwing 金矿完成复产首次浇铸黄金",
+      "fact": "Namib Minerals 宣布在津巴布韦东部 Redwing 金矿浇铸首批黄金，标志该矿停产七年后重返商业生产。公司计划分阶段爬坡，推进 2027 年一季度完成最终可研（DFS）并通过安装更大产能提升机扩大 2027 年矿石处理与产金规模。",
+      "sources": [
+        {
+          "name": "MINING.COM 报道 Namib Minerals Redwing 首次浇金",
+          "url": "https://www.mining.com/namib-minerals-pours-first-gold-at-historic-redwing-gold-mine/"
+        }
+      ]
+    },
+    {
+      "id": "boto-diamba-sud-gold",
+      "date": "2026-11-27",
+      "title": "塞内加尔 Boto 金矿揭幕，Diamba Sud 金矿项目奠基",
+      "fact": "塞内加尔总统法耶当地 11 月 26 日在凯杜古大区为摩洛哥 Managem 集团投资约 4.64 亿美元建设的 Boto 金矿（该国第三座工业金矿，已于 2025 年 9 月浇铸首块金锭）揭幕，同日为加拿大 Fortuna Mining 旗下 Diamba Sud 金矿奠基。Diamba Sud 初始投资约 4 亿美元，6 月可研规划 9.4 年矿寿产金约 105 万金衡盎司（前四年年均 15.8 万盎司），目标 2028 年二季度首次浇金，大规模建设仍待采矿许可签发与董事会最终投资批准。",
+      "sources": [
+        {
+          "name": "Socialnetlink 报道塞内加尔总统府矿山揭幕与奠基",
+          "url": "https://www.socialnetlink.org/2026/11/27/senegal-boto-gold-mine-faleme-iron-diamba-sud/"
+        },
+        {
+          "name": "Benin Web TV 报道 Diamba Sud 奠基及可研产能",
+          "url": "https://beninwebtv.bj/en/senegal-diamba-sud-a-gold-mining-project-worth-240-billion-fcfa-launched-in-kedougou/"
+        }
+      ]
+    },
+    {
+      "id": "bullabulling-gold",
+      "date": "2026-11-27",
+      "title": "澳大利亚 Bullabulling 金矿订购长周期磨矿与破碎设备",
+      "fact": "Minerals 260 当地 11 月 27 日澳交所公告，已向中信重工订购半自磨机与球磨机、向美卓（Metso）订购主破碎机，以支持西澳 Bullabulling 金矿年处理矿石 750 万吨的生产目标。同周项目已选定 NRW Holdings 为优先采矿承包商，营地建设完成度超 50%，最终可研（DFS）与最终投资决定（FID）目标仍为 2027 年一季度。",
+      "sources": [
+        {
+          "name": "Minerals 260 澳交所公告（PDF）",
+          "url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX:MI6:6A1357476/pdf/inline/longlead-items-ordered-village-and-dfs-remain-on-track"
+        },
+        {
+          "name": "International Mining 核对设备订单与承包商进展",
+          "url": "https://im-mining.com/2026/11/27/citic-metso-to-provide-comminution-crushing-equipment-to-minerals-260-bullabulling-gold-project/"
+        }
+      ]
+    },
+    {
+      "id": "kandiole-nord-gold",
+      "date": "2026-11-28",
+      "title": "马里内阁批准 Kandiolé-Nord 大型金矿 12 年期采矿许可草案",
+      "fact": "马里部长会议当地 11 月 27 日批准法令草案，向 Roscan Gold 当地子公司授予凯斯大区 Kandiolé-Nord 大型金矿最长期限 12 年的采矿许可证。据公司 2026 年 3 月初步经济评估（PEA），该项目规划年处理矿石约 250 万吨，前四年年均产金约 9.28 万金衡盎司，13 年规划期内累计约 83.5 万金衡盎司（属研究预期而非实际产量）。",
+      "sources": [
+        {
+          "name": "Benin Web TV 报道马里部长会议批准采矿许可草案",
+          "url": "https://beninwebtv.bj/en/mali-government-approves-a-12-year-permit-for-kandiole-nord-gold-mine/"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-11-30T00:31:05+08:00"
+}
