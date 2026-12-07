@@ -1,0 +1,323 @@
+{
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "coverage": [
+    "检索覆盖北京时间 2026 年 11 月 30 日至 12 月 6 日（含周末）。以披露或实质进展为准，有可核发布时间的按北京时间归日，并注明与事项发生地日期的差异。查阅智利 INE、SMA 和巴新财政部文件、巴西 CVM 与澳交所披露、矿企原始公告、工会更新及中英文和当地行业报道，区分历史产量、在产状态、指引与规划产能。",
+    "覆盖南北美、赞比亚与刚果（金）铜带、澳大利亚、巴新、印尼、蒙古、中国、巴基斯坦及欧亚其他产区。追溯原文后，印尼 Grasberg 分阶段爬坡与 Batu Hijau 前九个月产量、蒙古 Oyu Tolgoi 井下复产及合资采区矿权磋商、紫金朱诺增储、美国 Copper World 投资批准均早于本周；秘鲁 Cerro Verde 堆场方案 11 月 27 日已有披露。未把本周转载、设备招采或未量化的下游冶炼扩建计作新增矿产供给。刚果（金）钴出口限制不计作铜矿停产。",
+    "直接核对 SMM 周度进口铜精矿历史及产品接口（201910240001）和冻结 CSV：11 月 27 日为上期，12 月 4 日为本期有效评估。东亚期货 12 月 4 日报告第 3、5 页交叉核对了现货 TC 与港口库存方向；未用港口实物吨数替代精矿含铜量。"
+  ],
+  "copper_events": [
+    {
+      "id": "chile-oct-output",
+      "date": "2026-11-30",
+      "title": "智利 10 月矿山铜产量同比降 7.2%，环比回升 9.7%",
+      "fact": "智利国家统计局（INE）11 月 30 日披露，2026 年 10 月矿山铜实际产量为 425,533 吨（含铜金属量），低于 2025 年 10 月的 458,342 吨，高于 2026 年 9 月的 387,870 吨。INE 将铜矿采选下降部分归因于一家主要企业暂时停工以及多个矿山矿石品位走低；这是 10 月统计，不是本周产量或新增减产。",
+      "sources": [
+        {
+          "name": "智利 INE 矿业生产数据（10 月矿山铜产量）",
+          "url": "https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/produccion-minera"
+        },
+        {
+          "name": "智利 INE 11 月 30 日统计公报第 2 页（采选变化原因）",
+          "url": "https://www.ine.gob.cl/docs/default-source/indice-de-produccion-industrial/boletines/2026/bolet%C3%ADn-sectores-econ%C3%B3micos-%C3%ADndice-de-producci%C3%B3n-industrial-%28ipi%29-octubre-2026.pdf#page=2"
+        },
+        {
+          "name": "LATAM Mining 核对 INE 产量及同比、环比基数",
+          "url": "https://www.latam-mining.com/chile-produccion-cobre-octubre-2026-ine-cae-7-por-ciento/"
+        }
+      ]
+    },
+    {
+      "id": "copperbelt-grid",
+      "date": "2026-11-30",
+      "title": "赞比亚—刚果（金）铜带跨境输电工程动工",
+      "fact": "Mercuria 11 月 30 日披露，两国于 11 月 29 日和 30 日分别在 Chambishi 与 Solwezi 举行跨境输电工程动工仪式。规划包括 Chambishi East–New Kasumbalesa、Kansanshi–Panda 和 Kansanshi–Fungurume 的 330 千伏联络线路。进展涉及矿业用电基础设施，不是新矿投产；本周未披露由此实现的矿山产量增加。",
+      "sources": [
+        {
+          "name": "项目投资方 Mercuria 11 月 30 日公告",
+          "url": "https://mercuria.com/presidents-of-zambia-and-drc-break-ground-on-mercuria-backed-power-infrastructure-connecting-africas-copperbelt/"
+        }
+      ]
+    },
+    {
+      "id": "capricorn-tsf3",
+      "date": "2026-12-01",
+      "title": "澳大利亚 Capricorn Copper 复产所需尾矿设施获州级批准",
+      "fact": "29Metals 在 12 月 1 日澳交所公告中确认，昆士兰州主管部门已批准 Capricorn Copper 修订后的最终环境许可，允许建设 3 号尾矿设施（TSF3）及配套设施。联邦 EPBC 审批仍未完成，公司目标是年底前回复联邦部门的补充资料要求，而不是年底前获批或复产。公告未宣布矿山恢复生产。",
+      "sources": [
+        {
+          "name": "29Metals 12 月 1 日澳交所公告（原始 PDF）",
+          "url": "https://s2.listcorp.com/asx/29m/29metals-limited/news/final-approval-for-tsf3-received-from-detsi-3445443.pdf"
+        },
+        {
+          "name": "澳大利亚联邦 EPBC 公开项目记录 2025/10365",
+          "url": "https://epbcpublicportal.environment.gov.au/all-referrals/project-referral-summary/?id=aec140b1-cac5-f011-bbd3-7c1e5289e8d7"
+        }
+      ]
+    },
+    {
+      "id": "tucuma-remediation",
+      "date": "2026-12-01",
+      "title": "巴西 Tucumã 整改方案设定提交目标，采选恢复仍待审批",
+      "fact": "Ero Copper 12 月 1 日表示，计划最迟于 12 月 3 日向帕拉州环境与可持续发展主管部门（SEMAS）提交整改方案。此前因溢流事件暂停的采矿和选矿，仅在 SEMAS 技术审查并批准后恢复。全周未检得公开确认方案已提交、获批或矿山复产的公告；公司未给出复产日期，Caraíba 铜矿与 Xavantina 金矿按各自计划运行。",
+      "sources": [
+        {
+          "name": "Ero Copper 12 月 1 日 Tucumã 整改与运营公告（原始 PDF）",
+          "url": "https://filemanager-cdn.mziq.com/published/1951db45-c927-4b21-b514-7cb902782309/6f6921e0-58d7-48b2-b6c3-f07ccdba4e02"
+        },
+        {
+          "name": "巴西 Brasil Mineral 核对提交目标与复产条件",
+          "url": "https://brasilmineral.com.br/noticias/ero-copper-espera-entregar-plano-de-remediacao-de-tucuma-ate-3-de-dezembro"
+        }
+      ]
+    },
+    {
+      "id": "marathon-financing",
+      "date": "2026-12-01",
+      "title": "加拿大 Marathon 铜钯矿完成约 13 亿加元融资安排",
+      "fact": "Generation Mining 宣布为安大略省 Marathon 项目签署债务及其他融资协议，约 9.58 亿加元额度仍须满足提款条件；加上已完成的股权与可转换票据融资，融资包合计约 13 亿加元。公司预计 2027 年下半年起按条件提款，另与 Boliden 签订精矿承购合同。项目此前已开始前期施工；此前可研预计 13 年矿寿共生产约 5.32 亿磅应付铜，属于全矿寿预测，不是当周产量或年产能。",
+      "sources": [
+        {
+          "name": "Generation Mining 12 月 1 日融资交割与承购公告",
+          "url": "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/"
+        },
+        {
+          "name": "Generation Mining 前期工程公告（可研应付铜口径）",
+          "url": "https://genmining.com/news/2026/generation-mining-commences-construction-at-marath-15486/"
+        }
+      ]
+    },
+    {
+      "id": "vale-copper-outlook",
+      "date": "2026-12-01",
+      "title": "淡水河谷更新铜产量展望：2027 年 38.5 万至 40.5 万吨",
+      "fact": "淡水河谷在 12 月 1 日 Vale Day 更新产量预测：2026 年估计约 38 万吨铜，2027 年指引为 38.5 万至 40.5 万吨，2032 年目标约 55 万吨，2036 年约 80 万吨。数字为铜产量而非铜当量，2026 年估计不是全年实绩。巴西 Carajás 投资组合中，Bacaba 计划于 2027 年启动，Salobo 粗粒浮选项目预计 2028 年启动，Alemão 仍待预计于 2027 年作出的最终投资决定。",
+      "sources": [
+        {
+          "name": "淡水河谷向巴西 CVM 提交的 12 月 1 日预测更新（铜与镍产量表）",
+          "url": "https://www.rad.cvm.gov.br/ENETWeb/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=ext&descTipo=IPE&numProtocolo=1595254&numSequencia=1119960&numVersao=1"
+        },
+        {
+          "name": "淡水河谷 Vale Day 官方项目与投产安排",
+          "url": "https://www.vale.com/ca/w/vale-day-2026-copper-iron-ore-efficiency/-/categories"
+        }
+      ]
+    },
+    {
+      "id": "ok-tedi-budget",
+      "date": "2026-12-01",
+      "title": "巴新 2027 年预算下调对 Ok Tedi 等矿山的 2026 年产出预估",
+      "fact": "巴布亚新几内亚财政部在本周提交的 2027 年预算中指出，干旱令 Ok Tedi、Porgera 与 Lihir 的 2026 年预计产出低于年中估计；资源部门全年增速预估由 +0.1% 下调至 −0.9%，不是 Ok Tedi 单矿减幅。预算仍列 Ok Tedi 为在产矿山，未给出干旱对应的单矿铜金属减产吨数或宣布停产。",
+      "sources": [
+        {
+          "name": "巴新财政部 2027 年预算第 1 卷，第 32 页产出预估与第 122 页在产矿山",
+          "url": "https://www.treasury.gov.pg/wp-content/uploads/2026/12/2027-National-Budget-_-Volume-1.pdf#page=32"
+        }
+      ]
+    },
+    {
+      "id": "vicuna-stage-one",
+      "date": "2026-12-03",
+      "title": "必和必拓与伦丁批准阿根廷 Vicuña 一期，目标 2030 年下半年首产",
+      "fact": "伦丁矿业当地 12 月 2 日晚（北京时间 12 月 3 日）及必和必拓 12 月 3 日对外披露 Vicuña 一期最终投资决定。双方各持 50%，项目一期资本开支估计 87 亿美元（100% 口径），开发阿根廷 Josemaría 矿床，规划 17.5 万吨矿石/日的硫化矿选厂，目标 2027 年一季度加大施工、2030 年下半年首产。按伦丁预测，一期进入满产后的前五年年均约产铜 20 万吨，不含二、三期，也不是首年指引；公司提示现有一期决定并非基于已界定矿产储量的可行性研究。",
+      "sources": [
+        {
+          "name": "伦丁矿业 Vicuña 一期投资决定及产品口径原文",
+          "url": "https://thelundingroup.pubco.net/lundin-group-of-companies/lundin-mining-corporation/news-releases/lundin-mining-and-bhp-sanction-vicuna-stage-1-con-123268/"
+        },
+        {
+          "name": "必和必拓 12 月 3 日交易所公告（原始 PDF）",
+          "url": "https://company-announcements.afr.com/asx/bhp/49999d9b-eec1-11f1-bc24-9e82c721c8f0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "highland-valley-bargaining",
+      "date": "2026-12-03",
+      "title": "加拿大 Highland Valley Copper 约定下周复谈，矿山仍以较低产能运行",
+      "fact": "加拿大当地 12 月 2 日，United Steelworkers Local 7619 确认与 Teck 排定 12 月 7 日至 11 日五天谈判，并暂缓替代工人投诉的相关程序。12 月 3 日当地报道援引 Teck 称，10 月 24 日起的罢工仍未结束，矿山继续以较低产能运行；未披露本周新增减产或发运损失吨数。恢复谈判不是达成协议或全面复产。",
+      "sources": [
+        {
+          "name": "United Steelworkers Local 7619 12 月 2 日罢工更新",
+          "url": "https://usw7619.weebly.com/strike-updates.html"
+        },
+        {
+          "name": "Castanet 12 月 3 日采访与 Teck 运行状态核对",
+          "url": "https://www.castanetkamloops.net/news/Kamloops/639889/Striking-Highland-Valley-Copper-workers-cautiously-optimistic-as-negotiations-set-to-resume"
+        }
+      ]
+    },
+    {
+      "id": "los-bronces-water-order",
+      "date": "2026-12-03",
+      "title": "智利 Los Bronces 接到紧急排水管理令，未确认全矿停产",
+      "fact": "智利环境监管局（SMA）当地 12 月 2 日发布第 3291 号措施（北京时间 12 月 3 日），要求 Anglo American Sur 立即减少向 San Francisco 河排放处理液、优先转至矿区设施，并每天监测及报告水质。措施系此前提铜酸性溶液溢流后的监管进展，未下令全面停采或停选，也没有给出铜精矿减产量。",
+      "sources": [
+        {
+          "name": "智利 SMA 监管公告（排放限制与监测要求）",
+          "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+        },
+        {
+          "name": "智利 SMA 案卷 MP-016-2026（生效日与第 3291 号措施）",
+          "url": "https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536"
+        }
+      ]
+    },
+    {
+      "id": "antamina-community-action",
+      "date": "2026-12-03",
+      "title": "秘鲁 Huamalíes 地方团体宣布针对 Antamina 的 2027 年抗议计划",
+      "fact": "秘鲁当地媒体 Diario Ahora 12 月 3 日报道并采访组织方：Huamalíes 省 12 月 2 日的大会拟于 2027 年 2 月 24 日至 26 日举行 72 小时地方抗议，要求解决 Antamina–Llata–Tingo Chico 道路文件等问题。报道未证实当周封堵矿山运输、矿山停产或减少发运；后续影响取决于抗议是否举行及是否影响物流。",
+      "sources": [
+        {
+          "name": "Diario Ahora 12 月 3 日对地方组织者的采访与日期核查",
+          "url": "https://ahora.com.pe/regional/huamalies-convoca-un-paro-de-72-horas"
+        }
+      ]
+    },
+    {
+      "id": "collahuasi-desalination",
+      "date": "2026-12-03",
+      "title": "智利 Collahuasi 恢复海水淡化厂环评许可，目标 2027 年上半年投运",
+      "fact": "智利环境评估局（SEA）12 月 3 日重新就 Collahuasi C20+ 项目作出有利环境决议，恢复此前因部分环评复审而中断的淡化厂许可。矿企披露淡化厂工程进度超过 95%，初始能力 1,050 升/秒，预期恢复收尾工程和测试，并于 2027 年上半年投运。约 35 亿美元的 C20+ 计划拟将硫化矿日处理能力增至 21 万吨矿石；这是选厂处理能力而非产铜量，淡化厂尚未投运。",
+      "sources": [
+        {
+          "name": "Portal Minero 刊载矿企环境许可说明与淡化厂投运目标",
+          "url": "https://www.portalminero.com/index.php/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi"
+        },
+        {
+          "name": "MINING.COM 12 月 3 日核对 SEA 决议与 C20+ 处理能力",
+          "url": "https://www.mining.com/chile-reinstates-key-permit-for-3-5b-collahuasi-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "china-concentrate-port-stocks",
+      "date": "2026-12-04",
+      "title": "中国样本港口铜精矿库存转降，现货 TC 同期回升",
+      "fact": "东亚期货 12 月 4 日周报记录，当日样本港口铜精矿库存为 70.29 万实物吨，周减 3.48 万实物吨（约 4.7%）；同期 SMM 周度进口铜精矿 TC 为 −199.72 美元/干吨。样本库存变动是港口流量与存量指标，不是矿产铜减产量，也不等于精矿含铜量。",
+      "sources": [
+        {
+          "name": "东亚期货 12 月 4 日报告第 5 页（铜精矿港口库存与 TC）",
+          "url": "https://www.eafutures.com/storage/file/20261204/aa2a962942df892b055780a5f58a58c2.pdf#page=5"
+        },
+        {
+          "name": "SMM 公开周度指数历史接口（产品 201910240001）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_mixen_history_prices?id=201910240001&beginDate=2026-11-30&endDate=2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "cobre-panama-stockpile-case",
+      "date": "2026-12-05",
+      "title": "Cobre Panamá 库存矿处理许可出现诉讼程序进展，未获新采矿许可",
+      "fact": "巴拿马媒体 Nexo 当地 12 月 4 日晚（北京时间 12 月 5 日）根据法院第 3124 号通知报道，最高法院第三庭准许 Minera Panamá 和当地矿业商会作为第三方参与第 27 号决议相关诉讼。本周诉讼进展仅据该报道，未单独取得通知原件；它不是实体裁决或新的采矿批准。First Quantum 三季报记录该项目 2026 年三季度从库存矿实际产铜 13,229 吨，并预计库存矿可支持处理至 2027 年年中；均不代表恢复采矿。",
+      "sources": [
+        {
+          "name": "Nexo 原始报道（列出法院通知、案号与决议适用范围）",
+          "url": "https://nexo.la/cobre-panama-mineral-apilado-demandas-corte/"
+        },
+        {
+          "name": "First Quantum 三季报（库存矿处理实际产量及预计期限）",
+          "url": "https://www.first-quantum.com/news/first-quantum-minerals-reports-third-quarter-2026-results/"
+        }
+      ]
+    },
+    {
+      "id": "reko-diq-suspension",
+      "date": "2026-12-06",
+      "title": "巴基斯坦 Reko Diq 铜金项目暂停全部现场作业",
+      "fact": "Barrick 当地 12 月 5 日（北京时间 12 月 6 日）公告，巴基斯坦 Reko Diq 发生致命安全事件后已暂停全部现场作业，未提供复工日期或新的首产计划。该项目尚未投产；2026 年三季管理层报告所列 2028 年底目标来自此前可研，不是此次停工后重申的指引。此次暂停影响开发节奏，不构成当期铜精矿减量。",
+      "sources": [
+        {
+          "name": "Barrick 12 月 5 日暂停作业公告",
+          "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/"
+        },
+        {
+          "name": "Barrick 2026 年三季管理层报告（第 32 页，此前首产目标）",
+          "url": "https://s25.q4cdn.com/322814910/files/doc_financial/quarterly_results/2026/q3/Barrick_Q3_2026_MD-A.pdf#page=32"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "四季度在产矿山仍有扰动，TC 回升不等于矿端复产",
+      "text": "Tucumã 采选已暂停，开始恢复仍取决于 SEMAS 审批；Highland Valley 仍以较低产能运行，12 月 7 日至 11 日谈判只是解除劳资扰动的一步。Los Bronces 已受排放管理约束，但没有可计入的精矿减产；Antamina 相关地方抗议排在 2027 年 2 月，也不能计作本周停产。同期周度 TC 虽回升但仍为负，且样本港口库存下降，两者不足以证明新增矿产供给已兑现。",
+      "event_ids": [
+        "tucuma-remediation",
+        "highland-valley-bargaining",
+        "los-bronces-water-order",
+        "antamina-community-action",
+        "china-concentrate-port-stocks"
+      ]
+    },
+    {
+      "title": "实际产出、预算预估和库存矿处理不能合并为周度减量",
+      "text": "智利 10 月实际矿产铜同比下滑、环比回升，表明当月部分修复但仍低于上年同期。巴新预算反映干旱对 Ok Tedi 等矿山 2026 年产出的下行压力，没有可单列的 Ok Tedi 铜吨数。巴拿马三季度库存矿产铜已兑现，短期供应还依赖库存和现行许可；新开采仍须另行获批。三者涉及不同时间、产品与统计口径，不作净额或吨数相加。",
+      "event_ids": [
+        "chile-oct-output",
+        "ok-tedi-budget",
+        "cobre-panama-stockpile-case"
+      ]
+    },
+    {
+      "title": "已取得的许可和开工事项改善中期条件，不等于当期增量",
+      "text": "Collahuasi 恢复淡化厂许可为 2027 年水源改善铺路，仍须完成工程、测试并稳定送水，选厂扩量还取决于运营条件；Capricorn Copper 州级许可已获批，联邦审批和后续设施建设仍是复产前提。赞比亚—刚果（金）互联须建成送电才可能缓解矿区电力约束。淡水河谷 2027 年增长预测和远期目标依赖 Bacaba 等项目按期推进，不计为本周供给。",
+      "event_ids": [
+        "collahuasi-desalination",
+        "capricorn-tsf3",
+        "copperbelt-grid",
+        "vale-copper-outlook"
+      ]
+    },
+    {
+      "title": "远期项目一进一停，新增供给的时点和量仍有条件",
+      "text": "Vicuña 一期进入建设执行阶段，目标 2030 年下半年首产，满产年均目标须经工程、许可和爬坡兑现；Marathon 完成融资安排并锁定部分未来精矿销售，仍需满足提款条件和完成施工。Reko Diq 停的是开发现场，未减少当期产出，复工需安全条件改善并有企业更新；此前首产目标不应直接外推。不能将阶段、期间和口径不同的项目数字相加。",
+      "event_ids": [
+        "vicuna-stage-one",
+        "marathon-financing",
+        "reko-diq-suspension"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "douta-gold-fid",
+      "date": "2026-12-01",
+      "title": "塞内加尔 Douta 金矿签署采矿协议并获最终投资批准",
+      "fact": "Thor Explorations 12 月 1 日公告签署采矿协议、董事会批准最终投资决定，已订购半自磨机和球磨机并推进大宗采购，目标 2028 年第三季度首次产金，尚未投产。",
+      "sources": [
+        {
+          "name": "Thor Explorations 12 月 1 日交易所公告原文（MFN 刊载）",
+          "url": "https://www.mfn.se/a/thor-explorations/signing-of-douta-mining-convention-final-investment-decision-and-commencement-of-project-execution"
+        }
+      ]
+    },
+    {
+      "id": "yunndaga-gold-permit",
+      "date": "2026-12-03",
+      "title": "西澳 Yunndaga 地下金矿取得最终环境批准",
+      "fact": "Brightstar 12 月 3 日公告，西澳主管部门已核准 Yunndaga 开发与闭矿方案，完成该矿环境审批。公司计划 2027 年下半年进行地下开发；建设中的 Laverton 选厂整体目标为 2027 年二季度首产黄金，不是 Yunndaga 已投产或同季供矿。",
+      "sources": [
+        {
+          "name": "Brightstar 12 月 3 日澳交所公告（原始 PDF）",
+          "url": "https://wcsecure.weblink.com.au/pdf/BTR/03170263.pdf"
+        }
+      ]
+    },
+    {
+      "id": "troilus-gold-copper-fleet",
+      "date": "2026-12-03",
+      "title": "魁北克 Troilus 金铜项目确定采矿车队供应框架",
+      "fact": "Troilus、日立建机和 Wajax 公告签署车队供应和长期支持框架，计划车队资本开支约 4.55 亿加元。项目目标 2027 年开工，仍在推进许可、详细工程和项目融资；该协议不等于建设决定或生产。",
+      "sources": [
+        {
+          "name": "Troilus 12 月 3 日车队框架联合公告",
+          "url": "https://troilusmining.com/news-and-media/news-releases/troilus-hitachi-and-wajax-announce-mining-fleet-partnership-to-advance-qubec-gold-copper-project-toward-construction"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-07T08:52:19+08:00"
+}
