@@ -1,0 +1,267 @@
+{
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "coverage": [
+    "检索覆盖北京时间 2026 年 12 月 7 日至 12 月 13 日（含周末）。以公开披露或实质进展为准，有明确发布时间的按北京时间归日，并注明与当地日期的差异。逐条核对矿企官方公告、伦交所 RNS、欧盟委员会官方决议及新闻稿、中国海关总署官方统计表、秘鲁 MINEM 及智利 Cochilco/Sernageomin 披露与可靠中英文行业报道，严格区分实际产量、贸易实物量、年度指引与远期规划产能。",
+    "覆盖南北美、欧洲、非洲铜带、中国、大洋洲及亚太主要产区。经溯源核查，Freeport-McMoRan 美国 Bagdad 45 亿美元扩产批准（11 月 4 日）、智利 Sagasca 铜矿重启获环境决议 RCA（12 月 3 日）、巴基斯坦 Reko Diq 全面停工（12 月 5 日，本周未见复工公告）、菲律宾 Runruno 金矿超指引公告（12 月 4 日）及新西兰 Bendigo-Ophir 金矿快速通道初审决定（12 月 4 日）均早于本周，未重复计入。追踪上周在产扰动：巴西 Tucumã 铜矿本周未见 SEMAS 批复整改方案或复产公告；加拿大 Highland Valley 铜矿劳资双方于 12 月 7–11 日复谈并延至周末，截至 12 月 13 日未达成临时协议，罢工仍在继续。另排除未形成矿端新增产量的下游冶炼/精炼及早期意向事项（含刚果（金）Buenassa 精炼厂获美国 DFC 支持、美国阿拉巴马原生铜冶炼厂探讨、艾芬豪 Western Forelands 寻合作意向及 Selkirk Minto 前期研究可转债）。",
+    "直接调用 SMM 公开历史接口（产品 201910240001，2026-12-07 至 2026-12-13）及公开产品接口，核对 12 月 11 日周五有效评估值（−188.36 美元/干吨，较 CSV 上期 12 月 4 日的 −199.72 美元/干吨回升 11.36 美元/干吨），并核对海关总署 11 月铜矿砂及其精矿进口实物吨数，未用实物吨数替代精矿含铜金属量。"
+  ],
+  "copper_events": [
+    {
+      "id": "glencore-copper-outlook",
+      "date": "2026-12-07",
+      "title": "嘉能可发布 2027–2030 年产量指引并提前三座铜矿项目时间表",
+      "fact": "嘉能可（Glencore）于 12 月 7 日年度投资者更新公告（UTC 09:03 / 北京时间 17:03）表示，2026 年整体产量按计划连续第三年落在初始指引区间内；新发布的 2027–2030 年四年产量指引对应至 2030 年铜当量年均复合增速约 6%，铜产量按计划于 2028 年达到约 100 万吨，并继续推进 2035 年约 160 万吨远期目标。项目层面，公司预计旗下铜项目至 2030 年合计新增年产能约 26.5 万吨，其中阿根廷 Alumbrera 预计投产时点由 2028 年上半年提前至 2027 年下半年，秘鲁 Coroccohuayco 由 2029 年下半年提前至 2028 年，刚果（金）Mutanda 硫化矿由 2031 年提前至 2030 年；上述属于规划与指引口径而非当期已兑现产量，2027–2030 年平均每年约 20 亿美元的重大项目资本开支（约 80% 投向铜）目前基本尚未承诺，仍待包括 MARA 在内的未来 12 至 15 个月最终投资决定（FID）及各项审批。",
+      "sources": [
+        {
+          "name": "嘉能可 12 月 7 日年度投资者更新官方公告",
+          "url": "https://www.glencore.com/media-and-insights/news/december-2026-investor-update"
+        },
+        {
+          "name": "伦交所 RNS 公告全文（Investegate 刊载）",
+          "url": "https://www.investegate.co.uk/announcement/rns/glencore--glen/december-2026-investor-update/9912225"
+        }
+      ]
+    },
+    {
+      "id": "peru-oct-copper-output",
+      "date": "2026-12-08",
+      "title": "秘鲁 10 月矿山铜产量同比降 8.5% 至 22.72 万吨，前十个月微降 0.9%",
+      "fact": "秘鲁当地 12 月 7 日（北京时间 12 月 8 日）据秘鲁能矿部（MINEM）《矿业统计公报》披露，2026 年 10 月秘鲁全国矿山铜实际产量为 227,240 吨精铜金属量（TMF），较 2025 年 10 月的 248,353 吨同比下降 8.5%；2026 年 1 至 10 月累计产铜 2,276,763 吨（TMF），较上年同期的 2,297,232 吨微降 0.9%。前十个月主要矿企中，Antamina 累计产铜 409,979 吨（同比增长 29.3%）居首，Las Bambas 产铜 344,451 吨（降 1.2%），Cerro Verde 产铜 334,142 吨（降 3.0%），Southern Peru 产铜 310,897 吨，Quellaveco 产铜 257,703 吨；10 月单月 Antamina 产 36,509 吨、Cerro Verde 产 35,969 吨。上述为截至 10 月的历史实际产量统计，不代表 12 月当周新增停减产。",
+      "sources": [
+        {
+          "name": "Minería y Proyectos 援引秘鲁 MINEM 10 月《矿业统计公报》明细",
+          "url": "https://mineriayproyectos.com/mineria/2026/12/07/produccion-cobre-peru-octubre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "boliden-2027-guidance",
+      "date": "2026-12-08",
+      "title": "瑞典 Boliden 发布 2027 年矿山指引：Aitik 品位提升推迟至 2028 年",
+      "fact": "Boliden 于 12 月 8 日（UTC 06:30 / 北京时间 14:30）发布 2027 年全年矿山入选品位与处理量指引：瑞典主力铜矿 Aitik 2027 年平均铜入选品位维持 0.16% 不变，原预期的品位提升推迟至 2028 年，但因闪长岩侵入减少，2027 年矿石处理量指引提升至 4,300 万吨。芬兰 Kevitsa 2027 年指引平均铜品位 0.27%（按计划改善）、矿石处理量 1,000 万吨；葡萄牙 Somincor 铜矿石品位指引 1.7%、处理量 240 万吨；瑞典 Zinkgruvan 铜矿石品位指引 2.4%、处理量 20 万吨。冶炼端 2027 年计划检修对营业利润影响预计为 −8 亿瑞典克朗（其中二季度 −6.75 亿、三季度 −1.25 亿），集团资本开支预计 155 亿瑞典克朗（其中矿山维持性投资 75 亿）。上述为 2027 年处理量与品位指引，非实际铜金属产量。",
+      "sources": [
+        {
+          "name": "Boliden 12 月 8 日 2027 年全年指引官方公告",
+          "url": "https://investors.boliden.com/en/press/boliden-guidance-2027-2503386"
+        }
+      ]
+    },
+    {
+      "id": "china-nov-concentrate-imports",
+      "date": "2026-12-08",
+      "title": "中国 11 月铜矿砂及其精矿进口 224.6 万实物吨，前十一个月同比降 4.4%",
+      "fact": "中国海关总署 12 月 8 日公布的《2026 年 11 月全国进口重点商品量值表》显示，2026 年 11 月中国进口铜矿砂及其精矿 224.6 万实物吨（进口额 88.346 亿美元）；2026 年 1 至 11 月累计进口 2,639.0 万实物吨（上年同期 2,761.9 万实物吨），累计进口量同比下降 4.4%，累计进口额 990.216 亿美元（同比增长 25.8%）。同期 11 月未锻轧铜及铜材进口 50.3 万吨，1 至 11 月累计 471.4 万吨（同比降 3.5%）。上述进口统计为港口通关实物吨数，不等于铜精矿含铜金属量或当周全球矿山产量。",
+      "sources": [
+        {
+          "name": "中国海关总署《2026 年 11 月全国进口重点商品量值表（美元值）》",
+          "url": "http://english.customs.gov.cn/Statics/70ddf460-f99d-41f7-984d-762a52d46581.html"
+        },
+        {
+          "name": "99 期货 12 月 8 日援引海关总署 11 月铜矿砂及未锻轧铜进口快讯",
+          "url": "https://www.99qh.com/article/1124050"
+        }
+      ]
+    },
+    {
+      "id": "pinto-valley-normal-ops",
+      "date": "2026-12-08",
+      "title": "美国 Pinto Valley 铜矿完成主破碎机重建并恢复正常运行",
+      "fact": "Capstone Copper 当地 12 月 8 日上午（美东时间 09:14 / 北京时间 22:14）公告，其全资拥有的美国亚利桑那州 Pinto Valley 铜矿在经历主破碎机重建停产期后已恢复正常运行。公告确认主破碎机已于 11 月 26 日开始重新调试（早于此前管理层预期的 12 月中旬），随后矿山顺利爬坡回归正常作业。公告未给出复产后单月增量或修订 2026 年全年铜产量指引。",
+      "sources": [
+        {
+          "name": "Capstone Copper 12 月 8 日 Business Wire 公告全文（BNN Bloomberg 刊载）",
+          "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/08/capstone-copper-returns-to-normal-operations-at-pinto-valley/"
+        },
+        {
+          "name": "Alliance Equity Research 12 月 8 日核对提前复产与三季度停机背景",
+          "url": "https://allianceequityresearch.com/insights/capstone-copper-pinto-valley-restart-throughput-cash-costs"
+        }
+      ]
+    },
+    {
+      "id": "copper-world-groundbreaking",
+      "date": "2026-12-08",
+      "title": "Hudbay 与三菱商事美国 Copper World 铜矿正式动工，目标 2029 年下半年首产",
+      "fact": "Hudbay Minerals 当地 12 月 8 日公告，与合资伙伴三菱商事（Mitsubishi Corporation）在美国亚利桑那州皮马县为 Copper World 铜矿项目举行正式动工仪式，项目施工现已启动。此前双方已于 2026 年 10 月批准项目最终投资决定（FID）。该项目资本开支超过 20 亿美元，建设工期预计约 36 个月，目标于 2029 年下半年实现首批产铜；投产后前 10 年规划年产铜约 10.2 万吨（含铜金属口径，属远期规划产能，非近期供给）。",
+      "sources": [
+        {
+          "name": "Hudbay Minerals 12 月 8 日 Copper World 正式动工官方公告",
+          "url": "https://hudbayminerals.com/investors/press-releases/press-release-details/2026/Hudbay-Breaks-Ground-on-Copper-World-Advances-Next-Major-U-S--Copper-Mine/default.aspx"
+        },
+        {
+          "name": "MINING.COM 12 月 8 日刊载动工公告",
+          "url": "https://www.mining.com/press-release/?id=6b1883310582c09af64ccdc9"
+        }
+      ]
+    },
+    {
+      "id": "los-azules-eu-strategic",
+      "date": "2026-12-08",
+      "title": "阿根廷 Los Azules 铜矿入选欧盟《关键原材料法案》战略项目清单",
+      "fact": "欧盟委员会于 12 月 8 日（欧洲中部时间 12:47 / 北京时间 19:47）通过第 C(2026)9950 号决定，在欧盟境外新认定 19 个《关键原材料法案》（CRMA）战略项目；McEwen Inc. 随后于 12 月 9 日公告确认，其持股 46.3% 子公司 McEwen Copper 全资拥有的阿根廷圣胡安省 Los Azules 铜矿位列其中。Los Azules 是美洲首个获此认定的铜矿项目，也是本批欧盟境外清单中唯一的铜项目。战略项目地位有助于对接欧盟机构融资及下游买家，但不包含直接拨款，也不代表项目已作出最终投资决定或形成当期铜产量。",
+      "sources": [
+        {
+          "name": "欧盟委员会 12 月 8 日 CRMA 境外战略项目公告页（含 C(2026)9950 决议）",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma/selected-projects_en"
+        },
+        {
+          "name": "欧盟委员会 12 月 8 日新闻稿 IP/26/2712",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712"
+        },
+        {
+          "name": "McEwen Inc. 12 月 9 日 Los Azules 入选官方公告",
+          "url": "https://www.mcewenmining.com/investor-relations/press-releases/press-release-details/2026/Los-Azules-Receives-Strategic-Project-Status-from-the-European-Union/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "kennecott-apex-extension",
+      "date": "2026-12-09",
+      "title": "力拓批准 29 亿美元投资美国 Kennecott Apex 扩帮项目，矿寿延至至少 2041 年",
+      "fact": "力拓（Rio Tinto）12 月 9 日（UTC 07:00 / 北京时间 15:00）通过伦交所及官网公告，决定在未来九年投入 29 亿美元实施美国犹他州 Kennecott 铜矿 Apex 项目（含新一轮露天扩帮、剥岩、重型设备、尾矿扩容、水务及地面与井下配套设施），将矿山服务年限延至至少 2041 年。力拓预计该项目在现有矿山规划之外，可在七年期间额外解锁约 200 万吨铜当量产量，其中包括额外 100 万吨铜、160 万盎司黄金和 1,500 万盎司白银及伴生副产品（项目产量目标由 49% 证实储量、49% 可信储量及 2% 推断资源支撑）。公告指出 Kennecott 目前约占美国精炼铜产量的 17% 与矿产铜的 12%；该项目属中长期矿寿延续与增量，非即期增产。",
+      "sources": [
+        {
+          "name": "力拓 12 月 9 日 Kennecott 29 亿美元投资官方公告",
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine"
+        },
+        {
+          "name": "伦交所 12 月 9 日力拓 RNS 公告",
+          "url": "https://www.londonstockexchange.com/en/news/article/RIO/rio-tinto-invests-to-extend-life-of-kennecott-mine/5c7f-eb-20-ad-e9-4eb087"
+        }
+      ]
+    },
+    {
+      "id": "codelco-el-teniente-charges",
+      "date": "2026-12-11",
+      "title": "智利监管机构就 El Teniente 致命岩爆事故向 Codelco 提出七项安全指控",
+      "fact": "路透社当地 12 月 10 日（UTC 19:53 / 北京时间 12 月 11 日凌晨）援引查阅到的智利国家地质矿业局（Sernageomin）决议报道，该监管机构已就 2025 年 7 月 El Teniente 井下铜矿 Andesita 采区岩爆坍塌致 6 人死亡事故，对智利国家铜业公司（Codelco）正式提出七项安全违规指控。该决议日期为 10 月 13 日，本周首次被媒体披露；指控称 Codelco 自 2023 年以来未充分采取岩爆风险缓解措施、事故前在地震活动加剧情况下仍保持井下通道开放，且未经批准擅自变更矿山设计并提交不完整事故报告（含最高级别的“极严重”违规）。Sernageomin 确认处罚程序正在推进，正在评估 Codelco 提交的书面申辩；法规下潜在处罚包括罚款或局部/全面临时或无限期关闭矿区，目前尚未作出最终裁决或下达新的停产令。",
+      "sources": [
+        {
+          "name": "MINING.COM 刊发路透社 12 月 10 日（北京时间 11 日）Sernageomin 指控报道",
+          "url": "https://www.mining.com/web/chile-regulator-charges-codelco-over-mine-accident-document-shows/"
+        },
+        {
+          "name": "Mining Weekly 12 月 11 日核对 Sernageomin 指控与申辩进展",
+          "url": "https://www.miningweekly.com/article/chile-regulator-charges-codelco-over-mine-accident-document-shows-2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "cochilco-oct-chile-mines",
+      "date": "2026-12-11",
+      "title": "智利 Cochilco 披露 10 月主力矿山产量：Escondida 同比降 16.4%，Codelco 降 5.1%",
+      "fact": "智利铜业委员会（Cochilco）当地 12 月 10 日（UTC 21:12 / 北京时间 12 月 11 日凌晨）公布 2026 年 10 月分矿山铜产量明细：全球最大铜矿 Escondida 当月实际产铜 100,800 吨，同比下降 16.4%；智利国家铜业公司（Codelco）10 月产铜 105,300 吨，同比下降 5.1%；Collahuasi 10 月产铜 36,200 吨，同比增长 3.4%。上述分矿数据对应 10 月历史实际产量，与上周智利 INE 发布的 10 月全国总量同比下降 7.2% 相互印证，并非 12 月当周新增停产。",
+      "sources": [
+        {
+          "name": "MINING.COM 刊发路透社 12 月 10 日（北京时间 11 日）Cochilco 10 月分矿产量报道",
+          "url": "https://www.mining.com/web/copper-output-at-chiles-escondida-mine-falls-16-in-october/"
+        }
+      ]
+    },
+    {
+      "id": "smm-tc-rebound-dec11",
+      "date": "2026-12-11",
+      "title": "SMM 进口铜精矿周度 TC 连续回升至 −188.36 美元/干吨，仍处深度负值",
+      "fact": "上海有色网（SMM）12 月 11 日公开历史及产品接口（产品 201910240001）显示，当日 SMM 进口铜精矿指数（周）评估均价为 −188.36 美元/干吨，较 12 月 4 日上期评估值（−199.72 美元/干吨）回升 11.36 美元/干吨，延续 11 月中旬以来的边际修复态势。尽管连续四周回升，加工费仍处于深度负值区间，反映全球铜精矿现货供应整体依然偏紧；同期智利 Codelco 董事长对外披露 2026 年旗下冶炼业务预计出现 7 亿至 8 亿美元现金亏损，印证负加工费与全球冶炼产能过剩对冶炼端的持续挤压。现货 TC 变动属加工费报价指标，不直接等同于矿端新增产量。",
+      "sources": [
+        {
+          "name": "SMM 公开周度进口铜精矿历史接口（2026-12-07 至 2026-12-13）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_mixen_history_prices?id=201910240001&beginDate=2026-12-07&endDate=2026-12-13"
+        },
+        {
+          "name": "SMM 公开产品接口（产品 201910240001 最新评估与口径）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_product_info?id=201910240001"
+        },
+        {
+          "name": "Mining Weekly 12 月 11 日援引 La Tercera 报道 Codelco 冶炼亏损预期",
+          "url": "https://www.miningweekly.com/article/codelco-chair-sees-up-to-800m-smelter-cash-loss-in-2026-la-tercera-reports-2026-12-11"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "实际产量与进口数据确认四季度初矿端偏紧，南美两主产国 10 月同步下滑",
+      "text": "已经兑现的历史数据方面，秘鲁 10 月全国矿山铜实际产量同比下降 8.5%（22.72 万吨精铜），智利 Cochilco 10 月分矿明细亦确认 Escondida（10.08 万吨，降 16.4%）与 Codelco（10.53 万吨，降 5.1%）同步回落，印证南美核心产区四季度初供给偏弱；二者分属不同国家统计体系且智利全国总量已于上周披露，不作重复加总。贸易流侧，中国 11 月铜矿砂及其精矿进口 224.6 万实物吨、1 至 11 月累计同比降 4.4%，与矿端偏紧格局一致，但海关实物吨数与矿山含铜金属吨口径不同，不可直接折算为矿端减产吨数。",
+      "event_ids": [
+        "peru-oct-copper-output",
+        "cochilco-oct-chile-mines",
+        "china-nov-concentrate-imports"
+      ]
+    },
+    {
+      "title": "Pinto Valley 提前复产缓解局部即期扰动，但监管风险与负 TC 制约短期宽松",
+      "text": "本周已发生的即期运营改善集中在美国 Pinto Valley 铜矿，其主破碎机于 11 月 26 日提前重启并在本周确认回归正常运行，方向上有助于修复四季度北美精矿产出，但企业未披露量化增量。反向风险方面，智利 Sernageomin 对 Codelco El Teniente 提出七项安全违规指控虽尚未下达新停产令，但后续申辩评估与裁决结果构成 2027 年智利井下采区恢复的持续约束。同期 SMM 周度 TC 虽回升至 −188.36 美元/干吨仍深处负值，结合 Codelco 预计冶炼端大幅现金亏损，说明矿端实质性宽松尚未兑现。",
+      "event_ids": [
+        "pinto-valley-normal-ops",
+        "codelco-el-teniente-charges",
+        "smm-tc-rebound-dec11"
+      ]
+    },
+    {
+      "title": "2027–2028 年中期指引分化：嘉能可提速项目与 Boliden 品位推迟并存",
+      "text": "中期供给预期呈现结构性分化。嘉能可将阿根廷 Alumbrera 投产提前至 2027 年下半年、秘鲁 Coroccohuayco 提前至 2028 年、刚果（金）Mutanda 硫化矿提前至 2030 年，预计铜项目至 2030 年合计新增年产能约 26.5 万吨并支撑 2028 年达产约 100 万吨，方向上改善 2027 年下半年后的供给前景，但兑现高度依赖未来 12 至 15 个月 MARA 等项目 FID 及未承诺资本开支落实。相对地，Boliden 将瑞典 Aitik 铜品位回升推迟至 2028 年，2027 年仅维持 0.16% 品位并靠 4,300 万吨处理量对冲，显示欧洲存量大型矿山 2027 年难以提供品位端增量。",
+      "event_ids": [
+        "glencore-copper-outlook",
+        "boliden-2027-guidance"
+      ]
+    },
+    {
+      "title": "北美大矿动工与扩帮锁定 2029 年后供给，欧盟战略清单强化远期融资可见度",
+      "text": "远期新增与接续产能方面，Hudbay 与三菱商事美国 Copper World 正式动工（工期约 36 个月，目标 2029 年下半年首产、前十年规划年产铜约 10.2 万吨）与力拓美国 Kennecott Apex 29 亿美元扩帮（矿寿延至至少 2041 年、七年额外解锁 100 万吨铜）均已进入实质投入阶段，方向上支撑 2029 年末至 2040 年代北美矿产铜供应，实际兑现取决于多年期施工、剥岩、尾矿与水务配套执行。阿根廷 Los Azules 入选欧盟 CRMA 战略项目有助于对接欧洲融资与承购，但未含直接资金且尚待最终投资决定，短期及中期不形成实际供给。三者周期与口径各异，不作吨数合并。",
+      "event_ids": [
+        "copper-world-groundbreaking",
+        "kennecott-apex-extension",
+        "los-azules-eu-strategic"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "fruta-del-norte-expansion",
+      "date": "2026-12-08",
+      "title": "厄瓜多尔 Fruta del Norte 金矿批准 3 亿美元扩产至 7,000 吨/日",
+      "fact": "Lundin Gold 当地 12 月 8 日公告，董事会批准厄瓜多尔 Fruta del Norte（FDN）金矿综合采选扩建方案，总增长资本开支 3 亿美元（选厂及营地扩建 1.7 亿美元、第二采矿面 FDN South 井下开发及设备 1.3 亿美元），拟由经营现金流全额出资。扩建将采选能力由 5,500 吨/日提升至 7,000 吨/日（2027 年均处理量目标 6,250 吨/日、2028 年达 7,000 吨/日），FDN South 计划 2029 年开始供矿；公司同步给出 2027–2029 年三年黄金产量指引，维持每年 47.5 万至 52.5 万盎司（属指引口径）。",
+      "sources": [
+        {
+          "name": "Lundin Gold 12 月 8 日董事会扩产批准及三年指引官方公告",
+          "url": "https://lundingold.com/news/lundin-gold-approves-mine-to-mill-expansion-to-7-0-122867/"
+        },
+        {
+          "name": "MINING.COM 12 月 9 日核对 Fruta del Norte 扩产与三年展望",
+          "url": "https://www.mining.com/lundin-gold-approves-300m-fruta-del-norte-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "niger-turkiye-first-gold",
+      "date": "2026-12-10",
+      "title": "土耳其国有矿企在尼日尔实现首座海外金矿首次浇铸黄金",
+      "fact": "土耳其能源与自然资源部长 Alparslan Bayraktar 于 12 月 10 日（当地时间 17:00 / 北京时间 22:00）在尼日尔首都尼亚美宣布，由土耳其国有矿业公司 MTAIC（持股 70%）与尼日尔政府（持股 30%）合资设立的 Niger Türkiye Mining Company（NTMC）在尼日尔 INCI（Boubene/Bandio）金矿完成首次浇铸黄金，标志着土耳其公共部门首个海外产金项目投产。按尼日尔部长会议此前采矿许可披露口径，该矿可采黄金储量估计约 4.08 吨，初期规划矿寿四年。",
+      "sources": [
+        {
+          "name": "Türkiye Today 12 月 10 日报道尼日尔金矿首次浇金与储量口径",
+          "url": "https://www.turkiyetoday.com/business/turkiye-pours-first-state-produced-gold-abroad-at-niger-mine-3234262"
+        },
+        {
+          "name": "土耳其阿纳多卢通讯社（AA）12 月 10 日尼日尔项目投产报道",
+          "url": "https://m.aa.com.tr/en/world/turkiye-launches-first-overseas-public-sector-gold-production-project-in-niger/4154837"
+        }
+      ]
+    },
+    {
+      "id": "cote-gold-reserves-lom",
+      "date": "2026-12-11",
+      "title": "加拿大 Côté 金矿纳入 Gosselin 矿体，黄金储量近翻倍至 1,360 万盎司",
+      "fact": "IAMGOLD 当地 12 月 10 日盘后（北京时间 12 月 11 日）发布加拿大安大略省 Côté 金矿（IAMGOLD 持股 70%、住友金属矿山持股 30%）更新版矿山寿命规划，将毗邻的 Gosselin 矿体并入露天采矿计划，使证实及可信黄金储量同比大增 93% 至 1,360 万盎司，规划矿山服务年限延至 35 年（至 2061 年）。更新规划预测前 15 年（2027–2041 年）按 100% 口径年均产金 41.6 万盎司；上述为技术报告规划预测，不改变当期实际产出。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 11 日报道 IAMGOLD Côté 金矿储量与 35 年规划更新",
+          "url": "https://www.mining.com/iamgold-nearly-doubles-cote-gold-reserves/"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-14T00:31:20+08:00"
+}
