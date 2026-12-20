@@ -1,0 +1,258 @@
+{
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "coverage": [
+    "检索覆盖北京时间 2026 年 12 月 14 日至 12 月 20 日（含周末）。以公开披露或实质进展为准，有明确发布时间的按北京时间归日，并注明与当地日期的差异。逐条核对矿企官方公告、智利第二环境法庭（2TA）及 Anglo American Chile 官方声明、工会罢工日更、中英文主流行业报道（Reuters、Bloomberg、MINING.COM、Mining Weekly、BioBioChile、The Clinic、MiningMX、OPB、证券时报网、中财网）及中国国家统计局公开数据，严格区分实际产出、停产令、年度指引、规划产能与下游冶炼自律。",
+    "覆盖南北美、非洲铜带、蒙古、中国、大洋洲及亚太主要产区。经溯源核查，南非 Orion Minerals Prieska 铜锌矿破土动工仪式（12 月 8 日）、秘鲁参议院通过取消 REINFO 非正规采矿登记框架法案（当地 12 月 12 日）以及刚果（金）ARSP 要求 Kamoa Copper 终止 213 家不合规分包商合同的第 042 号决定（12 月 10 日签发、12 月 12 日公告）均早于本周，未重复作为本周新增铜矿事实计入；美国 NOAA 于 12 月 15 日认证 The Metals Company（TMC）太平洋深海多金属结核商业回收许可申请，仅进入环评程序且涉及国际海底管辖争议，距实际商业产铜尚远，未列为铜矿供给事件。另追踪前期在产与开发扰动：巴西 Tucumã 铜矿本周未见 SEMAS 批复整改或复产公告；巴基斯坦 Reko Diq 本周未见复工公告；巴拿马 Cobre Panamá 本周未见新采矿许可或复产决定；中国国家统计局 12 月 15 日发布的 11 月工业数据（十种有色金属 681 万吨、同比降 2.9%）属下游冶炼统计，未计入矿山产量。",
+    "直接调用 SMM 公开历史接口（产品 201910240001，2026-12-14 至 2026-12-20）及公开产品接口，核对 12 月 18 日周五有效评估值（−174.26 美元/干吨，较 CSV 上期 12 月 11 日的 −188.36 美元/干吨回升 14.10 美元/干吨，is_mixed=0），并结合本周中国主流铜冶炼企业联合减产倡议核对精矿加工费与冶炼端动向。"
+  ],
+  "copper_events": [
+    {
+      "id": "rio-tinto-copper-guidance",
+      "date": "2026-12-14",
+      "title": "力拓发布 2027 年铜产量指引 89 万至 98 万吨，并计划增投 40 亿美元加速铜业务",
+      "fact": "力拓（Rio Tinto）12 月 14 日（GMT 07:00 / 北京时间 15:00）通过澳交所/伦交所及官网发布年终投资者更新公告，维持 2026 年合并铜产量指引 80 万至 87 万吨并预计落于区间上端（受益于蒙古 Oyu Tolgoi 前十一个月铜产量同比增逾 20%），首次给出 2027 年合并铜产量指引为 89 万至 98 万吨（预计同比增长约 8%，主要由 Oyu Tolgoi 井下持续爬坡驱动），并重申 2030 年年产 100 万吨铜目标。资本配置方面，公司 2026 年宣布的资本释放举措合计约 120 亿美元（预计 2027 年底前收回约 100 亿美元现金，取决于交易交割），拟将其中的约 40%（约 40 亿美元）在现有资本开支指引（2026 与 2027 年集团资本开支均不超过约 110 亿美元）之外用于未来数年加速铜业务内生及外延增长；此外，公司已达成协议将对阿根廷 Los Azules 铜矿持有方 McEwen Copper 的持股比例由约 17% 提高约一倍，预计未来数周交割。上述 2027 年数据为产量指引、2030 年为远期目标，不代表当期已兑现增量。",
+      "sources": [
+        {
+          "name": "力拓 12 月 14 日年终投资者更新官方公告（ASX/LSE）",
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth"
+        },
+        {
+          "name": "Mining Weekly 12 月 14 日核对力拓 40 亿美元铜投资与 120 亿美元资本释放计划",
+          "url": "https://www.miningweekly.com/article/rio-tinto-announces-plans-to-unlock-12bn-in-capital-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "china-smelters-cut-proposal",
+      "date": "2026-12-14",
+      "title": "中国主流铜冶炼企业召开会议并倡议在设计产能基础上整体减产 10% 以上",
+      "fact": "12 月 14 日，中国主流铜冶炼企业相关负责人召开会议后公开四条行业自律倡议：严控新增矿铜冶炼产能；启动行业联合自律，主要企业主动压降原料投料量，在设计产能基础上整体减产 10% 以上，若市场未能及时回归正常将进一步加大减产幅度；坚持理性经营与诚信履约，抵制低价抢货与囤积居奇；强化长线思维保障产业链稳定。倡议指出，冶炼产能扩张过快导致铜精矿供应趋紧，按当前市场条件测算企业面临巨额亏损；证券时报 12 月 20 日报道同时指出，2027 年度国际铜精矿长协加工费谈判正在推进，市场主流预期基准或首次跌入负值。该举措属冶炼端需求侧自律倡议，本身不增加矿端产量，且不具强制约束力，实际压产幅度与执行持续性仍有待观察。",
+      "sources": [
+        {
+          "name": "中财网 12 月 14 日刊载中国主流铜冶炼企业四条联合自律倡议全文",
+          "url": "https://www.cfi.net.cn/newspage.aspx?id=20261214000383&client=phone"
+        },
+        {
+          "name": "证券时报网 12 月 20 日报道冶炼减产倡议及 2027 年长协 TC 谈判背景",
+          "url": "https://www.stcn.com/article/detail/4388381.html"
+        }
+      ]
+    },
+    {
+      "id": "drc-haut-katanga-export-hold",
+      "date": "2026-12-16",
+      "title": "刚果（金）上加丹加省海关下令暂扣 45 家矿企及加工商铜钴出口",
+      "fact": "路透社当地 12 月 15 日（UTC 16:31 / 北京时间 12 月 16 日凌晨）援引查阅到的官方通知报道，刚果（金）南部铜钴带核心产区上加丹加省（Haut-Katanga）海关部门于 12 月 10 日签发通知（本周首次披露），要求对 45 家矿业及加工企业的出口货物实施留置（retained），直至相关企业向省主管部门补交燃油使用相关的证明文件。通知所列企业包括国有矿企 Gécamines、国有钴贸易商 Entreprise Générale du Cobalt（EGC）以及多家在刚中资采选和加工企业。通知未说明燃油合规问题的具体细节，也未披露受影响的铜金属出口吨数或是否已有货物实际滞留；该措施属针对燃油单证的省级海关合规留置，与刚果（金）11 月 30 日起全国暂停钴出口的政策不同。",
+      "sources": [
+        {
+          "name": "MINING.COM 刊发路透社 12 月 15 日（北京时间 16 日）上加丹加省海关限制出口报道",
+          "url": "https://www.mining.com/web/congo-restricts-exports-from-45-copper-cobalt-firms-over-fuel-use/"
+        }
+      ]
+    },
+    {
+      "id": "quebrada-blanca-tailings-charges",
+      "date": "2026-12-16",
+      "title": "智利矿业监管机构就 Quebrada Blanca 尾矿设施安全问题向 Teck 提出至少 11 项指控",
+      "fact": "路透社当地 12 月 15 日（UTC 18:04 / 北京时间 12 月 16 日凌晨）披露，智利国家地质矿业局（Sernageomin）依据 2026 年 8 月 4 日和 9 月 1 日两份决议（本周首次公开），就北部塔拉帕卡大区 Quebrada Blanca 铜矿（Teck 持股 60%）尾矿设施涉嫌违反安全与设计规范提出至少 11 项指控，其中多项定性为“极严重”（very serious），法规下潜在处罚涵盖高额罚款直至全面停产。指控源于 2025 年两起事故：其一为 2025 年 3 月未经批准将尾矿管道管径由 28 英寸缩减至 16 英寸导致管道脱开喷溅尾矿（无人员伤亡），检查人员并发现初期坝坝顶长裂缝及下游坡局部坍塌；其二为 2025 年 9 月坝顶局部塌陷致作业卡车从未经批准的扩建平台滑入尾矿库。Teck 回应称已按期答辩并立即落实整改与预防措施；该矿 2025 年实际产铜 19 万吨，2027 年产量指引为 24 万至 27.5 万吨，永久尾矿管道预计 2027 年一季度完工。截至本周尚未作出处罚裁决或下达停产令。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 15 日（北京时间 16 日）援引路透社报道 Sernageomin 对 QB 尾矿指控",
+          "url": "https://www.mining.com/chile-charges-teck-over-quebrada-blanca-dam-safety/"
+        }
+      ]
+    },
+    {
+      "id": "centinela-second-concentrator",
+      "date": "2026-12-17",
+      "title": "智利 Centinela 二号选厂工程进度达 90.6% 并启动空载调试，按期推进 2027 年投产",
+      "fact": "12 月 16 至 17 日（北京时间 12 月 17 日），智利矿企安托法加斯塔（Antofagasta）披露，其投资 44 亿美元的北部 Centinela 铜矿二号选厂项目（Nueva Centinela）截至 11 月底总体施工进度已达 90.6%，按计划与预算推进 2027 年投产。现场已启动前期测试与调试，完成破碎回路空载测试及 6 公里长距离矿石输送带建设，并首次试运行高压辊磨机（HPGR）及两台球磨机电机。二号选厂设计日处理矿石 9.5 万吨，投产后将使 Centinela 选矿处理能力翻倍并将矿山服务年限延至 2051 年，规划新增年产铜约 14.4 万吨（含金钼伴生合计约 17 万吨铜当量）；公司现有业务 2025 年产铜约 24 万吨、2026 年预计不超过 21.5 万吨。二号选厂属尚未投产的在建扩产产能，投产后仍需爬坡，分析师预计约于 2029 年初达产。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 17 日报道 Centinela 二号选厂进度及调试进展",
+          "url": "https://www.mining.com/antofagasta-nears-start-up-at-4-4-billion-centinela-expansion/"
+        },
+        {
+          "name": "REDIMIN 12 月 16 日（北京时间 17 日）核对 Nueva Centinela 90.6% 进度与 14.4 万吨规划产能",
+          "url": "https://www.redimin.com/resources/nueva-centinela-surpasses-90-progress-megaproject-to-add-144-000-tonnes-of-copper-a-year/"
+        }
+      ]
+    },
+    {
+      "id": "chuquicamata-open-pit-extension",
+      "date": "2026-12-17",
+      "title": "Codelco 否认关闭 Chuquicamata 分部，评估露天矿延寿至 2038 年以弥补井下爬坡缺口",
+      "fact": "智利当地 12 月 17 日（UTC 14:51 / 北京时间 22:51），智利国家铜业公司（Codelco）北方运营副总裁 Lindor Quiroga 在智利众议院矿业与能源委员会听证会上明确否认将关闭 Chuquicamata 分部，并披露公司正在评估露天矿新增 49 Extensión Norte 与 49 Extensión Este 两个采矿阶段，拟将原定 2029 年上半年结束（49S 阶段）的露天采矿延续至 2038 年。公司指出，评估露天延寿旨在为选厂补充矿源，以弥补 Chuquicamata 井下矿爬坡滞后造成的供矿缺口——该井下矿当前日处理量约 7 万吨矿石，仅为原规划 14 万吨/日的一半。同时，Codelco 正推进 Chuquicamata、Radomiro Tomic 与 Ministro Hales 三个分部的一体化联合开采规划。上述露天延寿仍处于年度商业与发展规划（PND）技术经济评估阶段，尚未形成最终审批或新增铜金属量指引。",
+      "sources": [
+        {
+          "name": "智利媒体 The Clinic 12 月 17 日报道 Codelco 众议院听证会及井下 7 万吨/日现状",
+          "url": "https://www.theclinic.cl/2026/12/17/codelco-descarta-cierre-de-chuquicamata-y-evalua-extender-operaciones-del-rajo-hasta-2038/"
+        },
+        {
+          "name": "智利 BioBioChile 12 月 17 日核对 Chuquicamata 露天延寿至 2038 年评估内容",
+          "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/codelco-estudia-extender-operaciones-en-el-rajo-de-chuquicamata-hasta-2038-y-niega-cierre-de-division.shtml"
+        }
+      ]
+    },
+    {
+      "id": "kamoa-kakula-tender-cancelled",
+      "date": "2026-12-18",
+      "title": "刚果（金）监管机构叫停 Kamoa-Kakula 露天采矿招标，复产补矿计划面临延误风险",
+      "fact": "彭博社及路透社 12 月 18 日（UTC 15:21 / 北京时间 23:21）披露，刚果（金）私营部门分包监管局（ARSP）于 12 月 16 日致函 Kamoa Copper（艾芬豪矿业与紫金矿业各间接持股 39.6%，刚果（金）政府持股 20%），责令取消 Kamoa-Kakula 铜矿综合体的露天采矿承包商招标并立即暂停授标。ARSP 称审查发现部分投标方涉嫌通过壳公司规避刚果（金）本国公民持股至少 51% 及有效管理控制的法定要求，但允许 Kamoa Copper 按合规程序重新招标。此次叫停继 12 月 10 日 ARSP 要求终止 213 家不合规分包商合同之后再添约束；浅部露天开采原本计划于 2027 年初启动承包商进场，用于弥补 2025 年 5 月 Kakula 井下地震涌水停产后的供矿缺口（艾芬豪此前已将 2027 年可售铜产量指引下调至 30 万至 35 万吨）。艾芬豪表示相信运营合规并将与 ARSP 沟通解决；本周未公告因此下调在产指引或停止现有井下/选厂作业。",
+      "sources": [
+        {
+          "name": "MiningMX 12 月 18 日援引彭博社报道 ARSP 叫停 Kamoa-Kakula 露天采矿招标",
+          "url": "https://miningmx.com/2026-12-18-drc-blocks-ivanhoe-zijin-copper-expansion-tender/"
+        },
+        {
+          "name": "Copperbelt Katanga Mining 12 月 18 日核对 12 月 16 日函件、艾芬豪回应及 2027 年指引背景",
+          "url": "https://copperbeltkatangamining.com/drc-orders-kamoa-kakula-open-pit-tender-scrapped-as-ivanhoe-shares-rebound/"
+        }
+      ]
+    },
+    {
+      "id": "smm-tc-rebound-dec18",
+      "date": "2026-12-18",
+      "title": "SMM 周度进口铜精矿 TC 连续第七周回升至 −174.26 美元/干吨，仍处深度负值",
+      "fact": "上海有色网（SMM）12 月 18 日公开历史接口及产品接口（产品 201910240001）显示，当日 SMM 进口铜精矿指数（周）评估均价为 −174.26 美元/干吨，较 12 月 11 日上期评估值（−188.36 美元/干吨）回升 14.10 美元/干吨（接口 Vchange=+14.1，is_mixed=0）。这是该指数自 10 月 30 日触及 −247.68 美元/干吨低点以来连续第七周回升，累计反弹 73.42 美元/干吨，与中国主流铜冶炼企业近期主动压降投料与联合减产倡议下的采购边际降温相呼应；但绝对水平仍深处负值区间，表明全球铜精矿现货供需尚未实质性转松。现货 TC 变动属加工费报价指标，不直接等同于矿端新增产量。",
+      "sources": [
+        {
+          "name": "SMM 公开周度进口铜精矿历史接口（2026-12-14 至 2026-12-20）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_mixen_history_prices?id=201910240001&beginDate=2026-12-14&endDate=2026-12-20"
+        },
+        {
+          "name": "SMM 公开产品接口（产品 201910240001 最新评估与口径）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_product_info?id=201910240001"
+        }
+      ]
+    },
+    {
+      "id": "highland-valley-talks-impasse",
+      "date": "2026-12-19",
+      "title": "加拿大 Highland Valley 铜矿劳资谈判陷入僵局且暂无后续会期，罢工进入第九周",
+      "fact": "加拿大不列颠哥伦比亚省当地时间 12 月 18 日晚（北京时间 12 月 19 日），代表 Highland Valley Copper 约 1,200 名工人的美国钢铁工人联合会（USW）Local 7619 发布周末罢工更新称，尽管过去数周双方在安全、粉尘与部分非经济条款上签署多项分段协议（green sheets），但在养老金未来增幅缩减及新轮休排班方案两项核心分歧上无法弥合，12 月 17 日双方离桌后，Teck 当地 12 月 18 日向内部发出的通报已明确使用“陷入僵局（impasse）”且“目前未安排进一步谈判日期（no further bargaining dates are currently scheduled）”。自 10 月 24 日开始的罢工由此延续至第九周且跨入圣诞假期，矿山仍维持低负荷运行；Teck 与工会均未披露本周量化减产或发运损失吨数。",
+      "sources": [
+        {
+          "name": "USW Local 7619 12 月 18 日（北京时间 19 日）官方罢工日更原文",
+          "url": "https://usw7619.weebly.com/strike-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "los-bronces-10day-suspension",
+      "date": "2026-12-19",
+      "title": "智利环境法庭批准勒令英美资源 Los Bronces 铜矿连续停产 10 天",
+      "fact": "智利当地 12 月 19 日上午（北京时间 12 月 19 日晚），智利第二环境法庭（Segundo Tribunal Ambiental，案号 S-87-2026）批准环境监管局（SMA）紧急临时措施申请，责令英美资源（Anglo American Sur S.A.）旗下主力铜矿 Los Bronces 连续停止运行 10 个自然日（10 días corridos），停产范围涵盖铜矿开采及冶金加工全流程，仅豁免应急处置、环境监测及矿山安全相关作业。此前 11 月 25 日融雪期断电引发含铜酸性溶液池溢流进入圣地亚哥上游马波乔河支流 San Francisco 溪，SMA 已于 12 月 17 日对英美资源提出三项环境指控（含最高级别违规，面临最高约 1,380 万美元罚款、关停或吊销环评许可风险）；12 月 19 日矿区再报新一轮酸性溶液排放后，SMA 当晨申请停产 30 天（指出若启用铜精矿管道向 Las Tórtolas 尾矿库导流须停用生产管道），法庭最终批复 10 天停产。英美资源智利公司 12 月 19 日声明确认立即遵照执行停产令，并提及选矿厂此前数日已停机，但未披露 10 天停产对应的具体减产吨数。",
+      "sources": [
+        {
+          "name": "智利第二环境法庭 12 月 19 日批准 Los Bronces 停产 10 天官方公告（案号 S-87-2026）",
+          "url": "https://tribunalambiental.cl/por-10-dias-corridos-tribunal-autorizo-paralizacion-de-faenas-de-los-bronces/"
+        },
+        {
+          "name": "英美资源智利公司（Anglo American Chile）12 月 19 日立即执行停产官方声明",
+          "url": "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-19"
+        },
+        {
+          "name": "Morningstar 刊载 AFP/Alliance News 12 月 20 日报道 Los Bronces 溢流、SMA 指控与停产令",
+          "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797761995539058100/operations-at-anglo-american-mine-in-chile-suspended-after-spill"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "年末即期扰动明显升温：Los Bronces 强制停产 10 天、Highland Valley 谈判僵局与刚果（金）海关留置叠加",
+      "text": "已经发生的当期供给收缩与物流阻滞集中在本周后半段。智利第二环境法庭 12 月 19 日批准勒令英美资源 Los Bronces 铜矿采选及冶金作业连续停产 10 天，且英美资源已确认立即执行，方向上直接造成 12 月下旬智利主力在产铜矿即期产出损失，后续能否按期复产取决于 10 天内酸性溢流治理与 SMA 监管评估，若后续延伸或处罚升级风险将继续外溢。北美方面，加拿大 Highland Valley Copper 劳资谈判在养老金与轮休问题上陷入僵局且暂无新会期，意味着始于 10 月 24 日的低负荷运行将跨越圣诞假期进入 2027 年初。非洲方面，刚果（金）上加丹加省海关要求留置 45 家矿企与加工商出口直至补交燃油单证，方向上构成短期发运延迟风险。三起事件均未披露可核对的量化减产或滞留金属吨数，不作吨数估算或加总。",
+      "event_ids": [
+        "los-bronces-10day-suspension",
+        "highland-valley-talks-impasse",
+        "drc-haut-katanga-export-hold"
+      ]
+    },
+    {
+      "title": "智利与刚果（金）监管趋严，构成 2027 年爬坡与复产兑现的持续约束",
+      "text": "本周暴露的监管风险对 2027 年存量爬坡构成下行约束。智利 Sernageomin 对 Teck 旗下 Quebrada Blanca 尾矿设施提出至少 11 项指控（含“极严重”级别），虽尚未下达停产令，但最终裁决及 2027 年一季度永久尾矿管道投运进度直接关系到 QB 能否如期由 2025 年的 19 万吨爬坡至 2027 年指引区间（24 万至 27.5 万吨）。刚果（金）ARSP 叫停 Kamoa-Kakula 露天采矿招标并要求重新合规招标，可能推迟原定 2027 年初的浅部露天采矿承包商进场，进而影响该矿弥补 Kakula 井下地震停产缺口、实现 2027 年 30 万至 35 万吨可售铜指引的节奏。智利 Codelco 披露 Chuquicamata 井下矿目前仅达 7 万吨/日（原目标一半）并评估将露天采矿延至 2038 年，印证老矿井下转型爬坡慢于预期，露天延寿尚处 PND 评估阶段，兑现依赖后续技术经济审批与资本投入。",
+      "event_ids": [
+        "quebrada-blanca-tailings-charges",
+        "kamoa-kakula-tender-cancelled",
+        "chuquicamata-open-pit-extension"
+      ]
+    },
+    {
+      "title": "力拓 2027 年增产指引与 Centinela 二号选厂进入调试，支撑 2027 年后结构性增量",
+      "text": "中期供给增量可见度最高的进展来自力拓与安托法加斯塔。力拓给出 2027 年合并铜产量指引 89 万至 98 万吨（较 2026 年 80 万至 87 万吨上端指引进一步增长约 8%），核心依托蒙古 Oyu Tolgoi 井下持续爬坡，并拟增投约 40 亿美元加速铜业务及翻倍增持阿根廷 Los Azules 项目母公司股份；实际兑现取决于 Oyu Tolgoi 井下进度、资产变现交割及远期项目投资决策。智利 Centinela 二号选厂施工已达 90.6% 并启动破碎与磨矿空载调试，按期指向 2027 年投产，规划新增年产铜 14.4 万吨，但投产后存在约两年爬坡期（市场预计约 2029 年初满产），2027 年贡献为渐进释放而非一次性达产。两项分属集团年度合并指引与单项目满产规划口径，周期与统计边界不同，不作吨数相加。",
+      "event_ids": [
+        "rio-tinto-copper-guidance",
+        "centinela-second-concentrator"
+      ]
+    },
+    {
+      "title": "中国冶炼端联合减产倡议推动现货 TC 七连升，但矿端实质偏紧仍未扭转",
+      "text": "精矿供需博弈方面，中国主流铜冶炼企业 12 月 14 日提出严控新增矿铜冶炼产能并在设计产能基础上整体减产 10% 以上的行业自律倡议，叠加 12 月 18 日 SMM 周度进口铜精矿 TC 指数环比回升 14.10 美元/干吨至 −174.26 美元/干吨（自 10 月底低点连续第七周修复），表明冶炼端主动压缩投料意愿正在边际缓解现货抢矿压力。然而，加工费仍深处负值区间且 2027 年长协谈判僵持，加之本周 Los Bronces 停产 10 天与 Highland Valley 罢工僵局延续，说明当前 TC 回升主要由冶炼需求端收缩驱动，并非上游铜矿供给实质转松；自律倡议的执行兑现度将成为 2027 年一季度精矿平衡与长协定价的关键变量。",
+      "event_ids": [
+        "china-smelters-cut-proposal",
+        "smm-tc-rebound-dec18"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "el-gallo-construction-financing",
+      "date": "2026-12-14",
+      "title": "McEwen 墨西哥 El Gallo 金矿获 3,500 万美元融资并推进一期建设，目标 2027 年四季度首产",
+      "fact": "McEwen Inc. 当地 12 月 14 日公告，就全资拥有的墨西哥锡那罗亚州 El Gallo 金矿与 Auramet International 达成 3,500 万美元非稀释性黄金预付融资（一期总资本开支预计 4,500 万美元，截至 2026 年底累计支出约 550 万美元）。目前一期详细工程及球磨机翻新已完成、土方施工推进中，选厂基础土建即将启动，目标 2027 年四季度实现首批产金；一期规划通过复选既有堆浸料在 10 年矿寿内年产约 2 万盎司黄金当量（AISC 预计 2,475 美元/盎司），属在建规划口径。",
+      "sources": [
+        {
+          "name": "McEwen Inc. 12 月 14 日 El Gallo 建设进展与 3,500 万美元融资官方公告",
+          "url": "https://www.mcewenmining.com/investor-relations/press-releases/press-release-details/2026/McEwen-Provides-El-Gallo-Mine-Construction-Update--Expected-Completion-Q4-2027/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "cove-gold-feasibility-study",
+      "date": "2026-12-18",
+      "title": "i-80 Gold 美国内华达 Cove 地下金矿可研初始投资翻倍至 3.91 亿美元并延后开发顺位",
+      "fact": "i-80 Gold 当地 12 月 17 日盘后（UTC 12 月 18 日 02:41 / 北京时间 10:41）发布美国内华达州 Cove 地下金矿可行性研究，首次确认证实及可信黄金储量 91.9 万盎司（360 万吨矿石、品位 8.01 克/吨），规划在约 8.3 年矿寿内回收黄金 76 万盎司（稳产年均 10.26 万盎司），作为公司 Lone Tree 高压氧化厂（预计 2027 年四季度调试）的远期难选矿矿源。但受排水与水务工程支出高达 1.92 亿美元影响，项目初始资本开支由 2025 年初步经济评估的约 1.75 亿美元翻倍增至 3.91 亿美元，公司已将 Cove 在整体开发序列中延后并继续评估降本方案；属技术研究规划，非在产增量。",
+      "sources": [
+        {
+          "name": "i-80 Gold 12 月 17 日（北京时间 18 日）PR Newswire 可研结果官方公告",
+          "url": "https://www.prnewswire.com/news-releases/i-80-gold-announces-feasibility-study-results-for-the-cove-underground-project-in-nevada-establishing-high-grade-maiden-reserves-and-future-refractory-feed-for-the-lone-tree-autoclave-302971406.html"
+        },
+        {
+          "name": "MINING.COM 12 月 18 日核对 Cove 初始资本开支翻倍及排期后移",
+          "url": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/"
+        }
+      ]
+    },
+    {
+      "id": "moss-gold-wheaton-royalty",
+      "date": "2026-12-19",
+      "title": "Wheaton Precious Metals 斥资 5,000 万美元购入加拿大 Moss 金矿权利金并铺路 5 亿美元流媒体融资",
+      "fact": "MINING.COM 当地 12 月 18 日（UTC 17:10 / 北京时间 12 月 19 日凌晨）报道，Wheaton Precious Metals 同意向 Gold X2 Mining 投资 5,000 万美元（约 7,210 万加元），收购加拿大安大略省西北部 Moss 露天金矿项目 1.25% 净冶炼收益权利金（累计产金达 360 万盎司后减半至 0.625%），交易预计 2027 年 1 月交割。若双方在商业化选矿前签署至少 5 亿美元的贵金属流媒体融资协议，Gold X2 可回购全部权利金。项目 2026 年 1 月初步经济评估规划 13.2 年矿寿年均产应付黄金 26.5 万盎司、初始资本开支约 20 亿加元；本次融资将用于工程、许可及目标 2028 年中完成的预可研，尚未作出建设决定。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 18 日（北京时间 19 日）报道 Wheaton 与 Gold X2 权利金及潜在流媒体协议",
+          "url": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/"
+        }
+      ]
+    },
+    {
+      "id": "grassy-mountain-oregon-permit",
+      "date": "2026-12-19",
+      "title": "美国俄勒冈州核发 35 年来首个化学提金综合许可，Grassy Mountain 金矿获最终州级批准",
+      "fact": "当地 12 月 18 日（MINING.COM UTC 20:22 / 北京时间 12 月 19 日凌晨），美国俄勒冈州地质与矿产工业部（DOGAMI）宣布向 Paramount Gold Nevada 旗下子公司 Calico Resources 核发 Malheur 县 Grassy Mountain 地下金银矿最终综合运营许可，成为 1991 年俄勒冈州设立化学提金许可制度 35 年来首个通过审批的项目（联邦土地管理局 BLM 已于 2026 年 1 月批准）。项目资本开支预计约 1.9 亿美元，按州许可披露预计可采约 38 万盎司黄金及 55.4 万盎司白银；但破土动工前仍须完成建设融资，并缴纳至少 2,210 万美元复垦及事故财务担保（含 2,110 万美元联邦复垦保证金与 100 万美元州级事故担保）及野生动物栖息地补偿额度，目前尚未开工或投产。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 18 日（北京时间 19 日）报道 Grassy Mountain 获俄勒冈州最终许可与融资条件",
+          "url": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/"
+        },
+        {
+          "name": "OPB 12 月 18–19 日核对俄勒冈州 DOGAMI 许可细节、预计可采量及保证金要求",
+          "url": "https://www.opb.org/article/2026/12/18/oregon-approves-malheur-county-gold-mine/"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-21T00:30:10+08:00"
+}
