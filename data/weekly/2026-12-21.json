@@ -1,0 +1,228 @@
+{
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "coverage": [
+    "检索覆盖北京时间 2026 年 12 月 21 日至 12 月 27 日（含圣诞假期及周末）。以公开披露或实质进展为准，有明确发布时间的按北京时间归日，并注明与当地日期的差异。逐条核对矿企官方公告与交易所披露（英美资源集团、紫金矿业上交所公告、Copper Giant CNW 公告、G Mining Ventures 公告）、中英文及西法语主流行业媒体（Reuters、Bloomberg 经由 MINING.COM、Kitco、El Mostrador、Cooperativa、Actualite.cd、TradingView/Small Caps、东方财富/华夏时报、腾讯新闻/智通财经），严格区分实际产量、监管停产令、评审备案储量、年度指引、早期规划产能与下游冶炼采购动态。",
+    "覆盖南北美、非洲铜带、中国、大洋洲及亚太主要产区。经溯源核查并剔除周外或非产能事件：巴里克（Barrick）就巴基斯坦 Reko Diq 铜金项目遭遇 12 月 4 日恐袭后向合资方发出不可抗力通知的官方声明落款及发布日期为当地 12 月 18 日（早于本周，巴基斯坦媒体于 12 月 22 日跟进报道，项目仍维持全面停工）；澳大利亚 Brightstar Resources 的 Sandstone 金矿预可研发布于 12 月 9 日、Hudbay 美国 Copper World 铜矿开工仪式在 12 月 8 日、Gold Fields 撤回对 Northern Star 收购要约在 12 月 8 日，均早于本周，未重复列为本周新增事实。另注：智利矿业部长 Daniel Mas 于当地 12 月 27 日表态应急结束后将复核英美资源与 Codelco 的 Los Bronces/Andina 联合开发协议，相关主流报道发布于 UTC 12 月 27 日 18:46（北京时间 12 月 28 日凌晨），已跨入下周窗口未计入本期事实；墨西哥 El Boleo 铜钴矿 12 月 23 日宣布 7.5 亿美元 SPAC 合并拟赴纳斯达克上市，未披露当期产量或明确扩产吨数与时间表，未单列为矿端供给事件。持续追踪前期扰动：加拿大 Highland Valley 铜矿劳资谈判在圣诞周仍维持 12 月 18 日形成的僵局、暂无新会期与量化减产披露；巴西 Tucumã 铜矿与巴拿马 Cobre Panamá 本周均未见复产或新采矿许可批准公告。",
+    "直接调用 SMM 公开历史接口（产品 201910240001，2026-12-21 至 2026-12-27）及公开产品接口，核对 12 月 25 日周五有效评估值（−162.92 美元/干吨，较 CSV 上期 12 月 18 日的 −174.26 美元/干吨回升 11.34 美元/干吨，is_mixed=0），并结合本周 CSPT 上海会议决定不设 2027 年一季度 TC/RC 指导价及 2027 年长协谈判僵持情况核对冶炼端动向。"
+  ],
+  "copper_events": [
+    {
+      "id": "mmg-kinsevere-arsp-subcontractors",
+      "date": "2026-12-22",
+      "title": "刚果（金）ARSP 责令五矿资源 Kinsevere 铜矿终止与 22 家不合规分包商合同",
+      "fact": "刚果（金）媒体 Actualite.cd（当地时间 12 月 22 日 11:49 / 北京时间 18:49）与 MINING.COM（UTC 12 月 22 日 15:23 / 北京时间 23:23）披露，刚果（金）私营部门分包监管局（ARSP）局长于当地 12 月 21 日签发第 044/ARSP/DG/2026 号决定，基于对 2025 财年供应商名录的合规检查结果，认定五矿资源（MMG）旗下 Kinsevere 铜矿使用的 22 家分包商不符合刚果（金）本地资本持股及总部设址等法定准入条件。决定责令 MMG Kinsevere 立即停止向上述 22 家企业授标、续约或展期，终止现有合同并将其移出供应商名录，且须在收到通知起 30 天内提交书面整改计划，逾期将面临法定处罚。这是继 12 月中旬针对 Kamoa-Kakula 后，ARSP 在刚果（金）铜钴带推进本地化合规执法的又一实质约束；截至本周尚未披露该指令对 Kinsevere 当期铜产量或年度指引的量化影响。",
+      "sources": [
+        {
+          "name": "Actualite.cd 12 月 22 日报道 ARSP 第 044 号决定责令 MMG Kinsevere 终止 22 家分包商合同",
+          "url": "https://actualite.cd/2026/12/22/sous-traitance-larsp-ordonne-mmg-kinsevere-de-resilier-ses-contrats-avec-22-entreprises"
+        },
+        {
+          "name": "MINING.COM 12 月 22 日核对 ARSP 对 MMG Kinsevere 30 天整改期限要求",
+          "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/"
+        }
+      ]
+    },
+    {
+      "id": "drc-haut-katanga-export-clearance",
+      "date": "2026-12-22",
+      "title": "刚果（金）上加丹加省海关放行至少 8 家矿企恢复铜发运，此前 45 家留置令局部松动",
+      "fact": "MINING.COM 于 UTC 12 月 22 日 15:23（北京时间 23:23）援引彭博社消息报道，针对刚果（金）上加丹加省海关总署分局（DGDA）12 月 10 日以燃油使用核查为由暂扣 45 家矿业及加工企业出口的命令，省海关在 12 月 17 日签发的通知（本周首次公开）中确认已有 7 家企业完成石油产品使用合规说明并获准恢复铜出口，其中包括紫金矿业、中国有色矿业及浙江华友钴业旗下在刚子公司；另有 KaiPeng Mining 通知物流商获准恢复发运，合计至少 8 家企业获得放行。报道同时确认，洛阳钼业（CMOC）、嘉能可及艾芬豪与紫金合资的 Kamoa-Kakula 铜矿原本即不在 12 月 10 日留置清单之列；而刚果（金）战略矿产监管局（ARECOMS）自 11 月 30 日实施的全国钴出口暂停令仍维持生效。报道未披露其余被留置企业的具体放行时间表或累计滞留的铜金属吨数。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 22 日援引彭博社报道上加丹加省海关放行至少 8 家矿企恢复铜出口",
+          "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/"
+        }
+      ]
+    },
+    {
+      "id": "copper-giant-mocoa-pea",
+      "date": "2026-12-22",
+      "title": "Copper Giant 发布哥伦比亚 Mocoa 铜钼矿首次初步经济评估，满产规划年均产铜 10.6 万吨",
+      "fact": "Copper Giant Resources（TSXV: CGNT）于 UTC 12 月 22 日 12:30（北京时间 20:30）通过 CNW 发布全资拥有的哥伦比亚普图马约省 Mocoa 铜钼矿首次初步经济评估（PEA，由 SLR Consulting 编制）。基准方案采用分期露天开采，初始处理规模 3 万吨/日，规划依托矿山税后现金流分两阶段扩建至 6 万吨/日和 12 万吨/日；初始资本开支预计 9.34 亿美元（含 3.46 亿美元间接费用及不可预见费），两次扩建资本开支预计分别为 5.29 亿美元和 7.77 亿美元。满产期 20 年内规划年均产铜当量 17.1 万吨（含年均产铜 10.6 万吨、产钼 1.24 万吨），32 年全矿寿累计产铜 63 亿磅、产钼 6.73 亿磅，扣除钼副产品抵扣后全维持成本（AISC）均值为 1.01 美元/磅铜；在 4.75 美元/磅铜价与 25 美元/磅钼价假设下税后 NPV（8%）为 20 亿美元、IRR 为 18.7%。该项目尚处 PEA 早期技术研究阶段，后续仍需推进预可研、哥伦比亚矿业开发审批及建设融资，属远期规划产能。",
+      "sources": [
+        {
+          "name": "Copper Giant Resources 12 月 22 日 CNW 官方公告（Mocoa 首次 PEA 全文）",
+          "url": "https://www.newswire.ca/news-releases/copper-giant-announces-maiden-mocoa-pea-us-2-0-billion-after-tax-npv-at-8-with-us-934-million-in-initial-capital-859410124.html"
+        }
+      ]
+    },
+    {
+      "id": "rio-tinto-mcewen-copper-los-azules",
+      "date": "2026-12-22",
+      "title": "力拓斥资 2.28 亿美元接盘 Stellantis 所持 McEwen Copper 18.2% 股权，对阿根廷 Los Azules 持股翻倍至 35.4%",
+      "fact": "McEwen Inc.（NYSE/TSX: MUX）公告及 MINING.COM 于 UTC 12 月 22 日 13:00（北京时间 21:00）披露，继力拓 12 月 14 日预告拟翻倍增持后，力拓关联方已正式以每股 38 美元、合计 2.28 亿美元现金收购车企 Stellantis 持有的全部 600 万股 McEwen Copper 普通股（占股 18.2%），使力拓对阿根廷圣胡安省 Los Azules 铜矿开发主体 McEwen Copper 的持股比例由 17.2% 增至 35.4%（McEwen Inc. 维持 46.3% 控股地位并享有 1.25% 净冶炼收益权利金），对应 McEwen Copper 估值约 12.5 亿美元（较 2024 年 10 月融资溢价 27%）。随着 Stellantis 退出，其董事会代表辞任且原对 Los Azules 阴极铜的包销权终止，使开发方在推进最终投资决策与项目融资时可将未来阴极铜产出面向新买家或融资方谈判。按 2025 年可行性研究，Los Azules 初始资本开支预计 31.7 亿美元，规划 21 年矿寿年均产阴极铜 14.82 万吨，已于 2025 年获批纳入阿根廷大型投资激励制度（RIGI）。本次交易为老股转让，资金归属 Stellantis，项目尚未作出最终投资决策或开工，属远期规划产能。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 22 日报道力拓 2.28 亿美元增持 McEwen Copper 至 35.4% 及 Stellantis 退出",
+          "url": "https://www.mining.com/rio-tinto-doubles-mcewen-copper-stake-in-228-million-deal/"
+        }
+      ]
+    },
+    {
+      "id": "zijin-julong-copper-reserves-filing",
+      "date": "2026-12-23",
+      "title": "紫金矿业西藏巨龙铜矿新增铜资源量 580.32 万吨、储量 548.62 万吨通过评审备案",
+      "fact": "紫金矿业（601899.SH）与参股方藏格矿业（持股 30.78%）于 12 月 23 日晚间公告，控股子公司西藏巨龙铜业收到西藏自治区自然资源厅出具的评审备案复函（藏自然资储备字〔2026〕010 号），巨龙矿区铜矿资源储量核实报告（估算基准日 2026 年 8 月 31 日）正式通过评审备案。备案后，巨龙矿区累计查明铜金属资源量增至 3,168.36 万吨（平均品位 0.27%）、累计查明铜金属储量增至 2,084.34 万吨（平均品位 0.30%）；较 2024 年前次备案（资源量 2,588.04 万吨、储量 1,535.73 万吨）分别新增铜金属资源量 580.32 万吨、新增铜金属储量 548.62 万吨（储量增幅约 36%），并新增伴生钼金属资源量 28.39 万吨（储量 31.80 万吨）与伴生银金属资源量 6,092 吨（储量 13,985 吨）。紫金矿业公告注记及 12 月 24 日对《华夏时报》回应同时明确，新增储量含采矿权深部估算储量（深部矿业权证仍在推进办理），评审备案属资源储量确认而非新开采许可或即时产能；巨龙二期已于 2026 年投产（2026 年前三季度矿产铜 21.65 万吨、全年预计达 30 万吨，二期达产规划最高年产 35 万吨），而此前设想年产 60 万吨的三期工程目前仍在内部论证方案、尚无实质进展。",
+      "sources": [
+        {
+          "name": "新浪财经刊载紫金矿业 12 月 23 日关于巨龙矿区新增资源储量通过评审备案的公告原文",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601899&id=12778650"
+        },
+        {
+          "name": "腾讯新闻（智通财经）12 月 23 日 20:46 核对巨龙矿区备案文号及铜钼银储量明细",
+          "url": "https://news.qq.com/rain/a/20261223A0HC2K00"
+        },
+        {
+          "name": "东方财富网（华夏时报）12 月 27 日报道紫金矿业回应深部权证、二期产量与三期论证现状",
+          "url": "https://finance.eastmoney.com/a/202612273965162616.html"
+        }
+      ]
+    },
+    {
+      "id": "cspt-no-q1-2027-tc-guidance",
+      "date": "2026-12-24",
+      "title": "中国铜原料联合谈判小组（CSPT）上海会议决定不设 2027 年一季度 TC/RC 指导价，连续第八季度缺席",
+      "fact": "路透社（经由 MINING.COM 与 Kitco，UTC 12 月 24 日 15:04 / 北京时间 23:04）援引两位知情人士报道，由约二十余家中国头部铜冶炼企业组成的中国铜原料联合谈判小组（CSPT）于 12 月 24 日在上海召开会议，决定不对 2027 年第一季度铜精矿现货加工精炼费（TC/RC）设定指导价，使这一传统现货基准连续第八个季度（整两年）缺席。报道称，受全球铜精矿严重短缺及冶炼产能扩张叠加影响，现货加工费深陷负值区间，同时中国主流冶炼企业与智利安托法加斯塔（Antofagasta）关于 2027 年年度长协基准 TC/RC 的谈判已持续逾一个月仍未达成协议。与会企业还讨论了 2027 年在更广范围冶炼厂推进减产并调研了一季度现货精矿需求，但未公布量化减产规模。报道并援引中国国家统计局数据指出，受原料趋紧及四季度检修延长影响，2026 年 11 月中国精炼铜产量同比降 1.9% 至 122 万吨（2025 年 10 月以来最低单月水平）。该事件属冶炼采购与定价端动态，本身不直接构成上游矿山新增产量。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 24 日刊载路透社报道 CSPT 连续第八季度不设季度 TC/RC 指导价",
+          "url": "https://www.mining.com/web/china-copper-smelters-group-does-not-set-tc-rcs-guidance-for-eighth-quarter-sources-say/"
+        },
+        {
+          "name": "Kitco 12 月 24 日刊载路透社同篇电讯核对 2027 年长协谈判及 11 月中国精炼铜产量 122 万吨",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/china-copper-smelters-group-does-not-set-tcrcs-guidance-eighth-quarter"
+        }
+      ]
+    },
+    {
+      "id": "smm-tc-rebound-dec25",
+      "date": "2026-12-25",
+      "title": "SMM 周度进口铜精矿 TC 连续第八周回升至 −162.92 美元/干吨，仍深处负值区间",
+      "fact": "上海有色网（SMM）12 月 25 日公开历史接口及产品接口（产品 201910240001）显示，当日 SMM 进口铜精矿指数（周）评估均价为 −162.92 美元/干吨，较 12 月 18 日上期评估值（−174.26 美元/干吨）回升 11.34 美元/干吨（接口 Vchange=+11.34，is_mixed=0）。这是该指数自 10 月 30 日触及 −247.68 美元/干吨低点以来连续第八周回升，累计反弹 84.76 美元/干吨，与中国冶炼企业四季度延长检修、主动控制投料与现货采购节奏放缓的边际变化相呼应；但绝对加工费仍深陷负值，且 CSPT 停发一季度指导价与 2027 年长协僵持并存，表明全球铜精矿现货供需尚未实质转松。现货 TC 变动属加工费报价指标，不直接等同于矿端新增产量。",
+      "sources": [
+        {
+          "name": "SMM 公开周度进口铜精矿历史接口（2026-12-21 至 2026-12-27）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_mixen_history_prices?id=201910240001&beginDate=2026-12-21&endDate=2026-12-27"
+        },
+        {
+          "name": "SMM 公开产品接口（产品 201910240001 最新评估与口径）",
+          "url": "https://www-old.metal.com/api/spotcenter/get_product_info?id=201910240001"
+        }
+      ]
+    },
+    {
+      "id": "los-bronces-extended-shutdown",
+      "date": "2026-12-27",
+      "title": "智利监管机构与环境法庭接连升级英美资源 Los Bronces 铜矿停产令，强制停产延至 2027 年 1 月 15 日",
+      "fact": "在 12 月 19 日获批停产 10 天的基础上，智利英美资源（Anglo American）旗下主力铜矿 Los Bronces（2025 年实际产铜 16.46 万吨）本周遭遇矿业安全监管与环境司法双重停产升级。首先，当地 12 月 23 日（MINING.COM UTC 12 月 24 日 00:22 / 北京时间 08:22），智利国家地质矿业局（Sernageomin）以英美资源未能在 12 月 22 日午夜截止期限前全面落实四项整改要求（包括抽清 Pérez Caldera 尾矿设施积液、修复水泵、增设第二条泵送管线及封堵中和厂渗漏）为由，下达无固定期限采选停产令（仅允许应急控水与尾矿坝安全作业）。随后，英美资源集团于 12 月 24 日发布官方公告称，自 12 月 24 日起将 Los Bronces 停产再延长 15 个工作日以修复阴极铜厂水管理系统，具体复产时间取决于整改完成度及智利监管部门批准。至智利当地 12 月 26 日晚（El Mostrador 12 月 26 日 19:10 CLT / 北京时间 12 月 27 日 06:10），智利第二环境法庭（2TA）再次批准环境监管局（SMA）申请，将原定 12 月 28 日到期的环境停产令延长至 2027 年 1 月 15 日（覆盖采矿及冶金生产全流程，SMA 称企业尚未提供充分安全保障），同时智利政府已就严重环境损害及涉嫌蓄意提交不完整信息对英美资源高管提起刑事控告。英美资源表示将在后续评估此次停产对铜产量、成本及相关法律监管程序的影响，截至本周公司尚未公布量化减产吨数。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 24 日报道 Sernageomin 因未按期完成四项整改下达 Los Bronces 无期限停产令",
+          "url": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/"
+        },
+        {
+          "name": "英美资源集团（Anglo American）12 月 24 日 Los Bronces 延长停产 15 个工作日官方公告",
+          "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
+        },
+        {
+          "name": "MINING.COM 12 月 24 日核对英美资源 15 个工作日停产及水务修复条件",
+          "url": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/"
+        },
+        {
+          "name": "智利媒体 El Mostrador 当地 12 月 26 日（北京时间 27 日）报道第二环境法庭将停产延至 2027 年 1 月 15 日",
+          "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-hasta-el-15-de-enero/"
+        },
+        {
+          "name": "MINING.COM 刊载路透社汇总核对 2025 年 16.46 万吨实际产量、1 月 15 日停产令及刑事控告",
+          "url": "https://www.mining.com/web/chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/"
+        }
+      ]
+    }
+  ],
+  "supply_analysis": [
+    {
+      "title": "智利 Los Bronces 停产升级并延至 2027 年 1 月 15 日，构成跨年最显著的即期矿端减量",
+      "text": "已经发生且直接削减当期及 2027 年初产出的核心扰动来自智利 Los Bronces 铜矿。该矿 2025 年实际产铜 16.46 万吨，本周在 12 月 19 日 10 天环境停产基础上，接连触发 Sernageomin 无期限矿山安全停产令、英美资源 12 月 24 日宣布的 15 个工作日延长停产以及智利第二环境法庭 12 月 26 日（北京时间 27 日）批复的环境停产延至 2027 年 1 月 15 日，意味着该矿确定跨年全流程停产且复产高度依赖 Pérez Caldera 积液抽排、中和厂堵漏、增设泵线及 Sernageomin 与 SMA 双重放行。由于英美资源尚未披露官方量化减产吨数，暂不对停产损失作估算，但停产时长由 10 天拉长至近一个月叠加刑事控告，已明确形成 2026 年末至 2027 年 1 月南美铜精矿与阴极铜的实质供给收缩，若后续融雪反复或监管放行滞后，减产外溢风险将延续至一季度。",
+      "event_ids": [
+        "los-bronces-extended-shutdown"
+      ]
+    },
+    {
+      "title": "刚果（金）海关放行局部缓释铜出口滞留风险，但 ARSP 分包合规执法向五矿 Kinsevere 蔓延",
+      "text": "非洲铜带本周呈现物流放行与本地化监管收紧并行的格局。发运端方面，上加丹加省海关已放行至少 8 家企业（含紫金、中国有色、华友钴业子公司及 KaiPeng Mining）恢复铜出口，且洛阳钼业、嘉能可与 Kamoa-Kakula 原本未受 12 月 10 日燃油单证留置令波及，方向上缓和了上周市场对刚果（金）铜出口大面积受阻的担忧，但其余 30 余家被点名企业的解禁进度仍未明朗。合规运营端方面，刚果（金）ARSP 继上周叫停 Kamoa-Kakula 露天招标后，本周再签发第 044 号决定责令五矿资源 Kinsevere 铜矿终止与 22 家不合规分包商合同并在 30 天内提交整改方案，表明本地化分包审查正演变为行业性常态约束。虽然两起事件均未披露量化产量或发运变动吨数，但分包商集中清退对 2027 年在产矿山外包施工与成本控制构成中期执行风险。",
+      "event_ids": [
+        "drc-haut-katanga-export-clearance",
+        "mmg-kinsevere-arsp-subcontractors"
+      ]
+    },
+    {
+      "title": "巨龙铜矿大幅增储与南美两项大型铜项目推进，增厚远期资源储备但无助缓解 2027 年即期偏紧",
+      "text": "资源与项目管线端本周出现三项大型进展，但全部指向中远期而非即期有效增量。国内方面，紫金矿业西藏巨龙铜矿评审备案新增铜资源量 580.32 万吨、新增储量 548.62 万吨（累计储量达 2,084.34 万吨），为我国最大单体铜矿进一步夯实资源底座，但公司已明确深部权证尚在办理、备案不等于即时产能，当前增量仍依托已投产的二期爬坡（2026 年预计产铜 30 万吨、达产规划 35 万吨），三期 60 万吨设想尚处论证期。南美方面，力拓斥资 2.28 亿美元增持阿根廷 Los Azules 开发方 McEwen Copper 至 35.4% 并随 Stellantis 退出释放包销灵活性（2025 年可研规划年均产阴极铜 14.82 万吨），哥伦比亚 Mocoa 铜钼矿首次 PEA 给出满产 20 年年均产铜 10.6 万吨（含钼 17.1 万吨铜当量）的远期蓝图；二者均尚未作出最终投资决策或开工，且分属储量备案、可研规划与 PEA 早期口径，不作吨数相加，兑现均需跨越多轮审批、融资与数年建设周期。",
+      "event_ids": [
+        "zijin-julong-copper-reserves-filing",
+        "rio-tinto-mcewen-copper-los-azules",
+        "copper-giant-mocoa-pea"
+      ]
+    },
+    {
+      "title": "CSPT 连续八季缺席指导价且长协僵持，SMM 现货 TC 八连升仍难改精矿深度负值格局",
+      "text": "精矿加工费与冶炼端博弈进入年末关键节点。12 月 25 日 SMM 周度进口铜精矿 TC 环比再涨 11.34 美元/干吨至 −162.92 美元/干吨（连续第八周回升、累计反弹 84.76 美元/干吨），印证 11 月中国精炼铜产量同比回落 1.9% 至 122 万吨、四季度冶炼厂延长检修及压降现货采购对加工费底部的边际托举。但与此同时，CSPT 于 12 月 24 日上海会议再度放弃设定 2027 年一季度 TC/RC 指导价（连续第八季度缺席），且中国主流冶炼厂与安托法加斯塔的 2027 年年度长协基准谈判僵持超一个月仍无结果，叠加本周智利 Los Bronces 跨年停产延至 1 月中旬，说明现货 TC 反弹仍属深度负值区间内的需求侧收缩修复，上游铜精矿结构性偏紧未见反转；2027 年一季度冶炼减产落地广度与长协最终定价将成为短期精矿供需再平衡的决定性因素。",
+      "event_ids": [
+        "cspt-no-q1-2027-tc-guidance",
+        "smm-tc-rebound-dec25"
+      ]
+    }
+  ],
+  "gold_briefs": [
+    {
+      "id": "g-mining-gurupi-gold-pea",
+      "date": "2026-12-21",
+      "title": "G Mining Ventures 发布巴西 Gurupi 金矿初步经济评估，规划 11 年矿寿年均产金 20 万盎司",
+      "fact": "G Mining Ventures（TSX: GMIN）于 12 月 21 日发布巴西马拉尼昂州全资 Gurupi 露天金矿初步经济评估（PEA）及更新资源量估算：设计年均处理矿石约 650 万吨，初始 11 年矿寿年均产金约 20 万盎司（商业化投产前 8 年年均 21.7 万盎司），净初始开发资本开支 9.23 亿美元（扣除 4,800 万美元投产前抵扣，含 1.27 亿美元不可预见费）；在 3,600 美元/盎司基准金价下税后 NPV（5%）为 20 亿美元、IRR 为 32.6%。更新后项目控制资源量 186 万盎司（5,271 万吨、品位 1.10 克/吨），推断资源量 116 万盎司（3,545 万吨、品位 1.02 克/吨）。属 PEA 早期研究规划，尚未作出最终投资决策。",
+      "sources": [
+        {
+          "name": "G Mining Ventures 12 月 21 日 Gurupi 金矿 PEA 官方公告",
+          "url": "https://investors.gmin.gold/English/news/news-details/2026/G-Mining-Ventures-Announces-Positive-Preliminary-Economic-Assessment-for-Gurupi-Gold-Project-in-Brazil-with-US2-0-Billion-After-Tax-NPV-and-33-IRR/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "mcewen-stock-mine-opens",
+      "date": "2026-12-23",
+      "title": "McEwen 加拿大安大略省 Stock 金矿按期启用，预计 2027 年上半年实现商业化生产",
+      "fact": "McEwen Inc.（NYSE/TSX: MUX）当地 12 月 22 日（北京时间 12 月 23 日）宣布，其加拿大安大略省蒂明斯（Timmins）附近 Fox 综合体的 Stock 金矿已按期并在 8,500 万美元（1.22 亿加元）预算内正式启用，预计 2027 年上半年实现商业化生产。公司预计在 Stock 爬坡及计划 2027 年开工的 Grey Fox 项目带动下，Fox 综合体年产量将由 2026 年的 2 万至 2.3 万盎司黄金当量增至 2027 年的 3 万至 3.5 万盎司、2028 年的 4 万至 5 万盎司，并自 2029 年起达到 7.5 万至 8.5 万盎司，服务年限延至至少 2041 年；Stock 矿山预计平均全维持成本（AISC）为 2,150 至 2,350 美元/盎司。上述 2027–2029 年数字属爬坡指引与规划，非当期实际产出。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 23 日报道 McEwen Stock 金矿启用及 Fox 综合体 2027–2029 年产量指引",
+          "url": "https://www.mining.com/mcewen-opens-stock-mine-targets-tripling-gold-production/"
+        }
+      ]
+    },
+    {
+      "id": "seabridge-ksm-substantially-started",
+      "date": "2026-12-24",
+      "title": "Seabridge 加拿大 KSM 金铜项目重获省级“实质性开工”认定，原住民部族筹备新一轮诉讼",
+      "fact": "Seabridge Gold（TSX: SEA / NYSE: SA）当地 12 月 23 日（UTC 17:30 / 北京时间 12 月 24 日凌晨）披露，加拿大不列颠哥伦比亚省环境评估办公室（EAO）重新裁定其大型 KSM 金铜项目已达“实质性开工（substantially started）”标准，确保该项目的省级环评证书不再面临到期失效（此前不列颠哥伦比亚省最高法院于 2026 年 6 月因原住民磋商不足撤销了 2024 年 7 月的原认定）。该裁定移除了公司推进合资开发伙伴谈判的关键许可障碍，但同日 Tsetsaut Skii km Lax Ha 原住民部族（TSKLH）宣布已指示律师筹备新一轮司法复核诉讼。项目尚未进入建设或投产阶段。",
+      "sources": [
+        {
+          "name": "MINING.COM 12 月 23 日（北京时间 24 日）报道 Seabridge KSM 重获环评认定及原住民诉讼动向",
+          "url": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/"
+        }
+      ]
+    },
+    {
+      "id": "brightstar-lord-byron-first-blast",
+      "date": "2026-12-24",
+      "title": "澳大利亚 Brightstar 旗下 Lord Byron 露天金矿完成首次生产爆破",
+      "fact": "澳交所上市公司 Aquirian（ASX: AQN）12 月 24 日公告，其全资子公司 Drillforce WA 已在 Brightstar Resources（ASX: BTR）位于西澳大利亚州 Laverton 的 Lord Byron 露天金矿项目完成首次生产爆破，标志着双方约 4,800 万澳元、为期三年的钻爆服务框架协议由前期钻探正式转入生产爆破阶段。Lord Byron 为该框架协议下首个推进的矿区，公告未披露当期量化产金吨数、品位或具体首金时间。",
+      "sources": [
+        {
+          "name": "TradingView（Small Caps）12 月 24 日报道 Aquirian 完成 Brightstar Lord Byron 金矿首次生产爆破",
+          "url": "https://www.tradingview.com/news/smallcaps:39c2e81a2094b:0-aquirian-completes-first-lord-byron-production-blast-under-48m-brightstar-agreement/"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-28T10:06:18+08:00"
+}
