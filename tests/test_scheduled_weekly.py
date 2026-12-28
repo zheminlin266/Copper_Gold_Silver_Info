@@ -32,6 +32,45 @@ class ScheduledWeeklyTest(unittest.TestCase):
         self.assertEqual(write.call_count, 2)
         sleep.assert_called_once_with(0.25)
 
+    def test_run_git_network_retries_transient_tls_and_timeout(self):
+        tls_error = RuntimeError(
+            "git exited with code 128: fatal: unable to access "
+            "'https://github.com/zheminlin266/Copper_Gold_Silver_Info.git/': "
+            "schannel: failed to receive handshake, SSL/TLS connection failed"
+        )
+        calls = []
+
+        def fake_git(*args):
+            calls.append(args)
+            if len(calls) == 1:
+                raise tls_error
+            if len(calls) == 2:
+                raise TimeoutError("git exceeded 120.0s")
+            return "ok"
+
+        with patch.object(weekly, "sleep") as sleep:
+            result = weekly.run_git_network(fake_git, "fetch", "origin", "refs/heads/main:refs/remotes/origin/main")
+        self.assertEqual(result, "ok")
+        self.assertEqual(len(calls), 3)
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [2, 4])
+
+    def test_run_git_network_fails_fast_on_non_transient_errors(self):
+        for message in (
+            "git exited with code 128: fatal: Authentication failed",
+            "git exited with code 1: ! [rejected] HEAD -> main (non-fast-forward)",
+            "git exited with code 128: The requested URL returned error: 403",
+        ):
+            calls = []
+
+            def fake_git(*args):
+                calls.append(args)
+                raise RuntimeError(message)
+
+            with patch.object(weekly, "sleep") as sleep, self.assertRaises(RuntimeError):
+                weekly.run_git_network(fake_git, "push", "origin", "HEAD:refs/heads/main")
+            self.assertEqual(len(calls), 1)
+            sleep.assert_not_called()
+
     def test_window_for_monday_start_catchup_and_year_boundary(self):
         for now, expected in [
             ("2026-11-15T23:59:59+00:00", "2026-11-02"),

@@ -26,6 +26,73 @@ from scripts.weekly_tc import tc_rows, update_tc
 
 WEEKLY_DATA = Path("data/weekly")
 WEEKLY_PROMPT = "Weekly_Task_Prompt.md"
+GIT_NETWORK_RETRY_DELAYS = (2, 4, 8, 15)
+_NON_TRANSIENT_GIT_ERRORS = (
+    "authentication failed",
+    "could not read username",
+    "permission denied",
+    "http 401",
+    "http 403",
+    "returned error: 401",
+    "returned error: 403",
+    "returned error: 404",
+    "non-fast-forward",
+    "[rejected]",
+    "remote rejected",
+    "pre-receive hook declined",
+    "repository not found",
+    "not a git repository",
+)
+_TRANSIENT_GIT_ERRORS = (
+    "schannel:",
+    "ssl/tls connection failed",
+    "tls handshake",
+    "ssl_connect",
+    "openssl ssl_",
+    "unexpected eof",
+    "connection was reset",
+    "connection reset",
+    "connection aborted",
+    "broken pipe",
+    "recv failure",
+    "send failure",
+    "failed to connect",
+    "couldn't connect",
+    "could not connect",
+    "timed out",
+    "timeout",
+    "could not resolve host",
+    "temporary failure in name resolution",
+    "empty reply from server",
+    "the remote end hung up unexpectedly",
+    "http/2 stream",
+    "http2 error",
+    "returned error: 500",
+    "returned error: 502",
+    "returned error: 503",
+    "returned error: 504",
+)
+
+
+def is_transient_git_network_error(error: BaseException) -> bool:
+    if isinstance(error, TimeoutError):
+        return True
+    if not isinstance(error, RuntimeError):
+        return False
+    text = str(error).lower()
+    if any(token in text for token in _NON_TRANSIENT_GIT_ERRORS):
+        return False
+    return any(token in text for token in _TRANSIENT_GIT_ERRORS)
+
+
+def run_git_network(git, *arguments: str):
+    for attempt in range(len(GIT_NETWORK_RETRY_DELAYS) + 1):
+        try:
+            return git(*arguments)
+        except (RuntimeError, TimeoutError) as error:
+            if attempt >= len(GIT_NETWORK_RETRY_DELAYS) or not is_transient_git_network_error(error):
+                raise
+            sleep(GIT_NETWORK_RETRY_DELAYS[attempt])
 
 
 def write_state(path: Path, state: dict) -> None:
@@ -65,7 +132,7 @@ def sync_checkout(git, report_path: str) -> str:
         raise ValueError("The checkout has an unexpected origin")
     allowed = {report_path, TC_PATH}
     require_clean_scope(git, allowed)
-    git("fetch", "origin", "refs/heads/main:refs/remotes/origin/main")
+    run_git_network(git, "fetch", "origin", "refs/heads/main:refs/remotes/origin/main")
     base = git("rev-parse", "origin/main")
     ahead = int(git("rev-list", "--count", "origin/main..HEAD"))
     if ahead:
@@ -203,7 +270,7 @@ def publish(git, command, base: str, report_path: str, week: date, tc_observatio
     if set(git("diff", "--name-only", base, "HEAD").splitlines()) != set(paths):
         raise ValueError("The weekly commit contains unexpected files")
     require_clean_scope(git, set())
-    git("push", "origin", "HEAD:refs/heads/main")
+    run_git_network(git, "push", "origin", "HEAD:refs/heads/main")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -248,7 +315,8 @@ def main(argv: list[str] | None = None) -> int:
                     return execute(arguments, log, capture=True, timeout=timeout, heartbeat=heartbeat, env=env)
 
                 def git(*arguments):
-                    return command(["git", *arguments])
+                    timeout = 120 if arguments and arguments[0] in {"fetch", "push"} else 1800
+                    return command(["git", *arguments], timeout=timeout)
 
                 try:
                     if not args.verify_only:
