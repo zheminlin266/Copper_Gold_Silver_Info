@@ -437,6 +437,38 @@ class ScheduledDailyTests(unittest.TestCase):
             thread.join(2)
             server.server_close()
 
+    def test_fetch_page_https_tls_error_falls_back_to_curl(self):
+        script = (
+            "import subprocess, urllib.error, urllib.request\n"
+            "from unittest.mock import patch\n"
+            "class FakeProc:\n"
+            "    def __init__(self, payload, rc=0):\n"
+            "        self.stdout = io.BytesIO(payload)\n"
+            "        self.stderr = io.BytesIO(b'')\n"
+            "        self.returncode = rc\n"
+            "    def wait(self, timeout=None): return self.returncode\n"
+            "    def kill(self): pass\n"
+            "import io\n"
+            "payload = b'<html>ok</html>\\n200' if sys.argv[3] == 'ok' else (b'a' * (8 * 1024 * 1024 + 1) + b'\\n200')\n"
+            "with patch.object(urllib.request, 'urlopen', side_effect=urllib.error.URLError('SSL: UNEXPECTED_EOF_WHILE_READING')), \\\n"
+            "     patch('shutil.which', return_value='curl'), \\\n"
+            "     patch.object(subprocess, 'Popen', return_value=FakeProc(payload)):\n"
+            "    exec(compile(sys.argv[4], '<fetch>', 'exec'), {'__name__': '__main__'})\n"
+        )
+        with (self.root / "curl-fallback.log").open("w", encoding="utf-8") as log:
+            out_ok = json.loads(daily.execute(
+                [daily.sys.executable, "-B", "-c", "import sys\n" + script,
+                 "https://example.invalid/", "5", "ok", daily.FETCH_PAGE_CODE],
+                log, capture=True, timeout=15,
+            ))
+            self.assertEqual(out_ok, {"status": 200, "text": "<html>ok</html>"})
+            out_big = json.loads(daily.execute(
+                [daily.sys.executable, "-B", "-c", "import sys\n" + script,
+                 "https://example.invalid/", "5", "big", daily.FETCH_PAGE_CODE],
+                log, capture=True, timeout=15,
+            ))
+            self.assertEqual(out_big, {"oversized": True})
+
     def test_bounded_timeout_and_flag_validation(self):
         self.report()
         with patch.object(daily, "execute", side_effect=daily.Pending("not yet")), \
@@ -495,7 +527,12 @@ class ScheduledDailyTests(unittest.TestCase):
             runner.side_effect = fail
             with self.assertRaises(daily.TerminalPublicationError):
                 daily.execute(["gh", "api"], log)
-            for message in ("HTTP 503 unavailable", "HTTP 403 API rate limit exceeded"):
+            for message in (
+                "HTTP 503 unavailable",
+                "HTTP 403 API rate limit exceeded",
+                'Get "https://api.github.com/repos/o/r/commits/main": EOF\n',
+                "unexpected EOF",
+            ):
                 def transient(command, **kwargs):
                     kwargs["stderr_path"].write_text(message)
                     return SimpleNamespace(returncode=1, timed_out=False)

@@ -33,23 +33,66 @@ TC_PATH = "data/smm_copper_concentrate_index_2026.csv"
 # Socket timeouts alone do not stop a slow-drip body. Run the whole request in
 # the existing supervised process tree, with an absolute remaining-time budget.
 FETCH_PAGE_CODE = """
-import gzip, io, json, sys
+import gzip, io, json, shutil, subprocess, sys
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
-request = Request(sys.argv[1], headers={
+
+LIMIT = 8 * 1024 * 1024
+url = sys.argv[1]
+timeout = float(sys.argv[2])
+request = Request(url, headers={
     "User-Agent": "DailyReportVerifier/2.0", "Cache-Control": "no-cache"})
+
+
+def fetch_via_curl():
+    curl = shutil.which("curl")
+    if not curl:
+        return None
+    proc = subprocess.Popen(
+        [curl, "-sS", "-L", "--compressed", "--max-time", str(timeout),
+         "-H", "User-Agent: DailyReportVerifier/2.0",
+         "-H", "Cache-Control: no-cache",
+         "-w", "\\n%{http_code}", "--", url],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+    )
+    try:
+        raw = proc.stdout.read(LIMIT + 64)
+        if len(raw) > LIMIT + 63:
+            proc.kill()
+            proc.wait()
+            return {"oversized": True}
+        stderr = proc.stderr.read().decode("utf-8", errors="replace").strip()
+        proc.wait(timeout=max(5.0, timeout))
+    except Exception:
+        proc.kill()
+        proc.wait()
+        raise
+    if proc.returncode:
+        return {"error": stderr or f"curl exited with code {proc.returncode}"}
+    body, sep, code_bytes = raw.rpartition(b"\\n")
+    if not sep or not code_bytes.strip().isdigit():
+        return {"error": "curl returned unexpected response format"}
+    status = int(code_bytes.strip())
+    if len(body) > LIMIT:
+        return {"oversized": True}
+    if status != 200:
+        return {"status": status}
+    return {"status": status, "text": body.decode("utf-8")}
+
+
 try:
-    with urlopen(request, timeout=float(sys.argv[2])) as response:
-        body = response.read(8 * 1024 * 1024 + 1)
-        if len(body) <= 8 * 1024 * 1024 and (response.headers.get("Content-Encoding", "").lower() == "gzip" or body.startswith(b"\\x1f\\x8b")):
+    with urlopen(request, timeout=timeout) as response:
+        body = response.read(LIMIT + 1)
+        if len(body) <= LIMIT and (response.headers.get("Content-Encoding", "").lower() == "gzip" or body.startswith(b"\\x1f\\x8b")):
             with gzip.GzipFile(fileobj=io.BytesIO(body)) as compressed:
-                body = compressed.read(8 * 1024 * 1024 + 1)
-        result = ({"oversized": True} if len(body) > 8 * 1024 * 1024
+                body = compressed.read(LIMIT + 1)
+        result = ({"oversized": True} if len(body) > LIMIT
                   else {"status": response.status, "text": body.decode("utf-8")})
 except HTTPError as error:
     result = {"status": error.code}
 except (URLError, TimeoutError) as error:
-    result = {"error": str(error)}
+    fallback = fetch_via_curl() if url.startswith("https://") else None
+    result = fallback if fallback is not None else {"error": str(error)}
 print(json.dumps(result))
 """
 
@@ -198,7 +241,9 @@ def execute(arguments: list[str], log, *, capture: bool = False, timeout: float 
         if arguments[0] == "gh":
             if any(token in details.lower() for token in
                    ("http 429", "http 500", "http 502", "http 503", "http 504", "timeout",
-                    "connection", "could not resolve", "tls handshake", "http 404")):
+                    "connection", "could not resolve", "tls handshake", "http 404",
+                    ": eof", "unexpected eof", "broken pipe", "wsarecv", "reset by peer",
+                    "stream error")):
                 raise Pending(f"Transient GitHub API failure: {details}")
         raise RuntimeError(f"{arguments[0]} exited with code {result.returncode}: {details}")
     return stdout_path.read_text(encoding="utf-8").strip() if capture else ""
