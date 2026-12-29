@@ -87,30 +87,39 @@ class ScheduledWeeklyTest(unittest.TestCase):
             self.assertEqual(len(calls), 1)
             sleep.assert_not_called()
 
-    def test_verify_publication_waits_for_pre_push_sha_handles_bad_json_and_backs_off(self):
+    def test_verify_publication_waits_for_pre_push_sha_retries_per_call_and_caches_immutable_sha(self):
         report = json.loads((weekly.ROOT / "data/weekly/2026-11-09.json").read_text(encoding="utf-8"))
         base_sha = "1" * 40
         new_sha = "2" * 40
         report_b64 = base64.b64encode(json.dumps(report).encode("utf-8")).decode("ascii")
         tc_b64 = base64.b64encode(TC_BASE.encode("utf-8")).decode("ascii")
-        commits_calls = 0
+        counts = {"commits": 0, "report": 0, "tc": 0, "runs": 0}
 
         def fake_execute(arguments, log, **kwargs):
-            nonlocal commits_calls
             endpoint = arguments[-1]
             if endpoint.endswith("/commits/main"):
-                commits_calls += 1
-                if commits_calls == 1:
+                counts["commits"] += 1
+                if counts["commits"] == 1:
                     return json.dumps({"sha": base_sha})
-                if commits_calls == 2:
+                if counts["commits"] == 2:
                     return "truncated-json"
                 return json.dumps({"sha": new_sha})
             if f"contents/data/weekly/2026-11-09.json?ref={new_sha}" in endpoint:
+                counts["report"] += 1
+                if counts["report"] == 1:
+                    raise weekly.Pending("Transient GitHub API failure: EOF")
                 return json.dumps({"content": report_b64})
             if f"contents/{weekly.TC_PATH}?ref={new_sha}" in endpoint:
+                counts["tc"] += 1
                 return json.dumps({"content": tc_b64})
             if "actions/workflows/validate.yml/runs" in endpoint:
                 self.assertIn("per_page=100", endpoint)
+                counts["runs"] += 1
+                if counts["runs"] == 1:
+                    return json.dumps({"workflow_runs": [{
+                        "head_sha": new_sha, "head_branch": "main", "event": "push",
+                        "run_number": 1, "status": "in_progress", "conclusion": None,
+                    }]})
                 return json.dumps({"workflow_runs": [{
                     "head_sha": new_sha, "head_branch": "main", "event": "push",
                     "run_number": 1, "status": "completed", "conclusion": "success",
@@ -133,7 +142,13 @@ class ScheduledWeeklyTest(unittest.TestCase):
                     poll_timeout=600, pre_push_sha=base_sha,
                 )
             self.assertEqual(sha, new_sha)
-            self.assertEqual([c.args[0] for c in sleeping.call_args_list], [15, 30])
+            # report content failed once (per-call retry=2s), succeeded on call 2, and was cached across the CI poll.
+            self.assertEqual(counts["report"], 2)
+            self.assertEqual(counts["tc"], 1)
+            self.assertEqual(counts["runs"], 2)
+            # Outer wait for pre_push_sha (15s), per-call retry on truncated commits JSON (2s),
+            # per-call retry on report EOF (2s), outer wait for in_progress CI (30s).
+            self.assertEqual([c.args[0] for c in sleeping.call_args_list], [15, 2, 2, 30])
 
     def test_window_for_monday_start_catchup_and_year_boundary(self):
         for now, expected in [

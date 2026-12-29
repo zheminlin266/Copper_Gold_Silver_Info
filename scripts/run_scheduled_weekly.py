@@ -179,7 +179,7 @@ def sync_checkout(git, report_path: str, *, log=None, heartbeat=None) -> str:
     return base
 
 
-def verify_pages(report: dict, latest: str, legacy_date: str, tc_text: str, fetch) -> None:
+def verify_pages(report: dict, latest: str, legacy_date: str, tc_text: str, fetch, *, verified_routes: set[str] | None = None) -> None:
     weekly = f"/weekly/{report['week_start']}"
     daily = f"/daily/{legacy_date}"
     sections = ["铜矿重要事实", "综合供给影响", "黄金简讯"]
@@ -196,11 +196,15 @@ def verify_pages(report: dict, latest: str, legacy_date: str, tc_text: str, fetc
         ("/historical-tc", ["Historical TC", *tc_markers(tc_text)], set()),
     ]
     for route, markers, links in checks:
+        if verified_routes is not None and route in verified_routes:
+            continue
         page = Page(fetch(route))
         rendered = " ".join(" ".join(page.text).split())
         missing = [marker for marker in markers if marker not in rendered]
         if missing or links - page.links:
             raise Pending(f"Production {route} is missing text {missing} or links {sorted(links - page.links)}")
+        if verified_routes is not None:
+            verified_routes.add(route)
 
 
 def verify_publication(
@@ -211,25 +215,57 @@ def verify_publication(
     report_path = f"{WEEKLY_DATA.as_posix()}/{report['week_start']}.json"
     latest = max(path.stem for path in (ROOT / WEEKLY_DATA).glob("????-??-??.json"))
     legacy = max(path.stem for path in (ROOT / "data").glob("????-??-??.json"))
+    verified_content_shas: set[str] = set()
+    verified_workflow_shas: set[str] = set()
+    verified_routes_by_sha: dict[str, set[str]] = {}
 
-    def remaining() -> float:
+    def remaining(cap: float = 120) -> float:
         budget = deadline - monotonic()
         if budget <= 0:
             raise TimeoutError("Weekly publication verification expired. Resume verification of the same week.")
-        return min(budget, 120)
+        return min(budget, cap)
 
-    def api(endpoint):
-        raw = execute(
-            ["gh", "api", f"repos/{REPOSITORY}/{endpoint}"], log,
-            capture=True, heartbeat=heartbeat, timeout=remaining(), env=env,
-        )
-        try:
-            payload = json.loads(raw)
-        except json.JSONDecodeError as error:
-            raise Pending(f"GitHub API returned invalid JSON for {endpoint}: {error}") from error
-        if not isinstance(payload, dict):
-            raise Pending(f"GitHub API returned non-object payload for {endpoint}")
-        return payload
+    def api(endpoint: str) -> dict:
+        retry_delays = (2, 4, 8)
+        for sub_attempt in range(len(retry_delays) + 1):
+            try:
+                raw = execute(
+                    ["gh", "api", f"repos/{REPOSITORY}/{endpoint}"], log,
+                    capture=True, heartbeat=heartbeat, timeout=remaining(35), env=env,
+                )
+                try:
+                    payload = json.loads(raw)
+                except json.JSONDecodeError as error:
+                    raise Pending(f"GitHub API returned invalid JSON for {endpoint}: {error}") from error
+                if not isinstance(payload, dict):
+                    raise Pending(f"GitHub API returned non-object payload for {endpoint}")
+                return payload
+            except (Pending, TimeoutError) as error:
+                if deadline - monotonic() <= 0:
+                    raise TimeoutError("Weekly publication verification expired. Resume verification of the same week.") from error
+                if "throttled" in str(error).lower() or sub_attempt >= len(retry_delays):
+                    raise
+                delay = min(retry_delays[sub_attempt], remaining(retry_delays[sub_attempt]))
+                log.write(f"Transient GitHub API call ({endpoint}) retry {sub_attempt + 1}/{len(retry_delays)} in {delay:.1f}s: {error}\n")
+                log.flush()
+                heartbeat({"pending": str(error)})
+                sleep(delay)
+
+    def fetch_with_retry(url: str) -> str:
+        retry_delays = (2, 4)
+        for sub_attempt in range(len(retry_delays) + 1):
+            try:
+                return fetch_page(url, log, timeout=remaining(45), heartbeat=heartbeat, env=env)
+            except (Pending, TimeoutError) as error:
+                if deadline - monotonic() <= 0:
+                    raise TimeoutError("Weekly publication verification expired. Resume verification of the same week.") from error
+                if sub_attempt >= len(retry_delays):
+                    raise
+                delay = min(retry_delays[sub_attempt], remaining(retry_delays[sub_attempt]))
+                log.write(f"Transient production fetch ({url}) retry {sub_attempt + 1}/{len(retry_delays)} in {delay:.1f}s: {error}\n")
+                log.flush()
+                heartbeat({"pending": str(error)})
+                sleep(delay)
 
     attempt = 0
     while True:
@@ -240,28 +276,32 @@ def verify_publication(
                 raise ValueError("GitHub returned an invalid main SHA")
             if pre_push_sha is not None and sha == pre_push_sha:
                 raise Pending(f"Remote main API still points to pre-push SHA {sha}; waiting for push propagation")
-            remote = api(f"contents/{report_path}?ref={sha}")
-            remote_content = remote.get("content")
-            if not isinstance(remote_content, str) or not remote_content.strip():
-                raise Pending(f"Remote {report_path} content missing at {sha}")
-            if json.loads(base64.b64decode(remote_content)) != report:
-                raise TerminalPublicationError("Remote main does not contain this weekly report")
-            tc = api(f"contents/{TC_PATH}?ref={sha}")
-            tc_content = tc.get("content")
-            if not isinstance(tc_content, str) or not tc_content.strip():
-                raise Pending(f"Remote {TC_PATH} content missing at {sha}")
-            if normalize_csv(base64.b64decode(tc_content).decode("utf-8-sig")) != normalize_csv(local_tc):
-                raise TerminalPublicationError("Remote TC CSV differs from the checked-out TC CSV")
-            runs = api(f"actions/workflows/validate.yml/runs?head_sha={sha}&branch=main&event=push&per_page=100")
-            workflow_runs = runs.get("workflow_runs")
-            if not isinstance(workflow_runs, list):
-                raise Pending(f"GitHub workflow runs response missing list for {sha}")
-            workflow_ready(workflow_runs, sha)
+            if sha not in verified_content_shas:
+                remote = api(f"contents/{report_path}?ref={sha}")
+                remote_content = remote.get("content")
+                if not isinstance(remote_content, str) or not remote_content.strip():
+                    raise Pending(f"Remote {report_path} content missing at {sha}")
+                if json.loads(base64.b64decode(remote_content)) != report:
+                    raise TerminalPublicationError("Remote main does not contain this weekly report")
+                tc = api(f"contents/{TC_PATH}?ref={sha}")
+                tc_content = tc.get("content")
+                if not isinstance(tc_content, str) or not tc_content.strip():
+                    raise Pending(f"Remote {TC_PATH} content missing at {sha}")
+                if normalize_csv(base64.b64decode(tc_content).decode("utf-8-sig")) != normalize_csv(local_tc):
+                    raise TerminalPublicationError("Remote TC CSV differs from the checked-out TC CSV")
+                verified_content_shas.add(sha)
+            if sha not in verified_workflow_shas:
+                runs = api(f"actions/workflows/validate.yml/runs?head_sha={sha}&branch=main&event=push&per_page=100")
+                workflow_runs = runs.get("workflow_runs")
+                if not isinstance(workflow_runs, list):
+                    raise Pending(f"GitHub workflow runs response missing list for {sha}")
+                workflow_ready(workflow_runs, sha)
+                verified_workflow_shas.add(sha)
+            route_cache = verified_routes_by_sha.setdefault(sha, set())
             verify_pages(
                 report, latest, legacy, local_tc,
-                lambda route: fetch_page(
-                    f"{SITE}{route}?weekly_check={sha}", log, timeout=remaining(), heartbeat=heartbeat, env=env,
-                ),
+                lambda route: fetch_with_retry(f"{SITE}{route}?weekly_check={sha}"),
+                verified_routes=route_cache,
             )
             if api("commits/main").get("sha") != sha:
                 raise Pending("Remote main advanced during verification")
@@ -273,7 +313,8 @@ def verify_publication(
             log.write(f"Publication pending ({attempt}): {error}\n")
             log.flush()
             heartbeat({"publication_attempt": attempt, "pending": str(error)})
-            delay = 15 * min(2 ** min(attempt - 1, 3), 8)
+            max_delay = 120 if "throttled" in str(error).lower() else 30
+            delay = min(15 * (2 ** min(attempt - 1, 3)), max_delay)
             sleep(min(delay, remaining()))
 
 
