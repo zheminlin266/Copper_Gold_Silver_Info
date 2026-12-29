@@ -48,8 +48,13 @@ _TRANSIENT_GIT_ERRORS = (
     "ssl/tls connection failed",
     "tls handshake",
     "ssl_connect",
+    "ssl_read",
     "openssl ssl_",
+    "gnutls",
     "unexpected eof",
+    "early eof",
+    "rpc failed",
+    "unexpected disconnect",
     "connection was reset",
     "connection reset",
     "connection aborted",
@@ -59,6 +64,11 @@ _TRANSIENT_GIT_ERRORS = (
     "failed to connect",
     "couldn't connect",
     "could not connect",
+    "proxy connect",
+    "received http code 408",
+    "received http code 502",
+    "received http code 503",
+    "received http code 504",
     "timed out",
     "timeout",
     "could not resolve host",
@@ -67,10 +77,19 @@ _TRANSIENT_GIT_ERRORS = (
     "the remote end hung up unexpectedly",
     "http/2 stream",
     "http2 error",
+    "curl 6",
+    "curl 7",
+    "curl 28",
+    "curl 35",
+    "curl 52",
+    "curl 56",
     "returned error: 500",
     "returned error: 502",
     "returned error: 503",
     "returned error: 504",
+    "returned error: 520",
+    "returned error: 522",
+    "returned error: 524",
 )
 
 
@@ -85,14 +104,26 @@ def is_transient_git_network_error(error: BaseException) -> bool:
     return any(token in text for token in _TRANSIENT_GIT_ERRORS)
 
 
-def run_git_network(git, *arguments: str):
-    for attempt in range(len(GIT_NETWORK_RETRY_DELAYS) + 1):
+def run_git_network(git, *arguments: str, log=None, heartbeat=None):
+    total_attempts = len(GIT_NETWORK_RETRY_DELAYS) + 1
+    for attempt in range(total_attempts):
         try:
             return git(*arguments)
         except (RuntimeError, TimeoutError) as error:
             if attempt >= len(GIT_NETWORK_RETRY_DELAYS) or not is_transient_git_network_error(error):
                 raise
-            sleep(GIT_NETWORK_RETRY_DELAYS[attempt])
+            delay = GIT_NETWORK_RETRY_DELAYS[attempt]
+            verb = arguments[0] if arguments else "network"
+            message = (
+                f"Transient git {verb} failure "
+                f"(attempt {attempt + 1}/{total_attempts}); retrying in {delay}s: {error}"
+            )
+            if log is not None:
+                log.write(message + "\n")
+                log.flush()
+            if heartbeat is not None:
+                heartbeat({"pending": message})
+            sleep(delay)
 
 
 def write_state(path: Path, state: dict) -> None:
@@ -123,7 +154,7 @@ def require_clean_scope(git, allowed: set[str]) -> None:
         raise ValueError(f"Unexpected working-tree changes: {sorted(unexpected)}")
 
 
-def sync_checkout(git, report_path: str) -> str:
+def sync_checkout(git, report_path: str, *, log=None, heartbeat=None) -> str:
     if git("rev-parse", "--abbrev-ref", "HEAD") != "HEAD":
         raise ValueError("Weekly publication requires the dedicated detached checkout")
     if git("config", "--get", "remote.origin.url") not in (
@@ -132,7 +163,10 @@ def sync_checkout(git, report_path: str) -> str:
         raise ValueError("The checkout has an unexpected origin")
     allowed = {report_path, TC_PATH}
     require_clean_scope(git, allowed)
-    run_git_network(git, "fetch", "origin", "refs/heads/main:refs/remotes/origin/main")
+    run_git_network(
+        git, "fetch", "origin", "refs/heads/main:refs/remotes/origin/main",
+        log=log, heartbeat=heartbeat,
+    )
     base = git("rev-parse", "origin/main")
     ahead = int(git("rev-list", "--count", "origin/main..HEAD"))
     if ahead:
@@ -169,12 +203,15 @@ def verify_pages(report: dict, latest: str, legacy_date: str, tc_text: str, fetc
             raise Pending(f"Production {route} is missing text {missing} or links {sorted(links - page.links)}")
 
 
-def verify_publication(report: dict, log, *, heartbeat, env, poll_timeout: float) -> str:
+def verify_publication(
+    report: dict, log, *, heartbeat, env, poll_timeout: float, pre_push_sha: str | None = None,
+) -> str:
     deadline = monotonic() + poll_timeout
     local_tc = (ROOT / TC_PATH).read_text(encoding="utf-8-sig")
     report_path = f"{WEEKLY_DATA.as_posix()}/{report['week_start']}.json"
     latest = max(path.stem for path in (ROOT / WEEKLY_DATA).glob("????-??-??.json"))
     legacy = max(path.stem for path in (ROOT / "data").glob("????-??-??.json"))
+
     def remaining() -> float:
         budget = deadline - monotonic()
         if budget <= 0:
@@ -182,39 +219,62 @@ def verify_publication(report: dict, log, *, heartbeat, env, poll_timeout: float
         return min(budget, 120)
 
     def api(endpoint):
-        return json.loads(execute(
+        raw = execute(
             ["gh", "api", f"repos/{REPOSITORY}/{endpoint}"], log,
             capture=True, heartbeat=heartbeat, timeout=remaining(), env=env,
-        ))
+        )
+        try:
+            payload = json.loads(raw)
+        except json.JSONDecodeError as error:
+            raise Pending(f"GitHub API returned invalid JSON for {endpoint}: {error}") from error
+        if not isinstance(payload, dict):
+            raise Pending(f"GitHub API returned non-object payload for {endpoint}")
+        return payload
 
+    attempt = 0
     while True:
         remaining()
         try:
-            sha = api("commits/main")["sha"]
-            if not re.fullmatch(r"[0-9a-f]{40}", sha):
+            sha = api("commits/main").get("sha")
+            if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
                 raise ValueError("GitHub returned an invalid main SHA")
+            if pre_push_sha is not None and sha == pre_push_sha:
+                raise Pending(f"Remote main API still points to pre-push SHA {sha}; waiting for push propagation")
             remote = api(f"contents/{report_path}?ref={sha}")
-            if json.loads(base64.b64decode(remote["content"])) != report:
+            remote_content = remote.get("content")
+            if not isinstance(remote_content, str) or not remote_content.strip():
+                raise Pending(f"Remote {report_path} content missing at {sha}")
+            if json.loads(base64.b64decode(remote_content)) != report:
                 raise TerminalPublicationError("Remote main does not contain this weekly report")
             tc = api(f"contents/{TC_PATH}?ref={sha}")
-            if normalize_csv(base64.b64decode(tc["content"]).decode("utf-8-sig")) != normalize_csv(local_tc):
+            tc_content = tc.get("content")
+            if not isinstance(tc_content, str) or not tc_content.strip():
+                raise Pending(f"Remote {TC_PATH} content missing at {sha}")
+            if normalize_csv(base64.b64decode(tc_content).decode("utf-8-sig")) != normalize_csv(local_tc):
                 raise TerminalPublicationError("Remote TC CSV differs from the checked-out TC CSV")
-            runs = api(f"actions/workflows/validate.yml/runs?head_sha={sha}&branch=main&event=push")
-            workflow_ready(runs["workflow_runs"], sha)
+            runs = api(f"actions/workflows/validate.yml/runs?head_sha={sha}&branch=main&event=push&per_page=100")
+            workflow_runs = runs.get("workflow_runs")
+            if not isinstance(workflow_runs, list):
+                raise Pending(f"GitHub workflow runs response missing list for {sha}")
+            workflow_ready(workflow_runs, sha)
             verify_pages(
                 report, latest, legacy, local_tc,
                 lambda route: fetch_page(
                     f"{SITE}{route}?weekly_check={sha}", log, timeout=remaining(), heartbeat=heartbeat, env=env,
                 ),
             )
-            if api("commits/main")["sha"] != sha:
+            if api("commits/main").get("sha") != sha:
                 raise Pending("Remote main advanced during verification")
             return sha
         except (Pending, TimeoutError) as error:
-            log.write(f"Publication pending: {error}\n")
+            if deadline - monotonic() <= 0:
+                raise TimeoutError("Weekly publication verification expired. Resume verification of the same week.") from error
+            attempt += 1
+            log.write(f"Publication pending ({attempt}): {error}\n")
             log.flush()
-            heartbeat({"pending": str(error)})
-            sleep(min(15, remaining()))
+            heartbeat({"publication_attempt": attempt, "pending": str(error)})
+            delay = 15 * min(2 ** min(attempt - 1, 3), 8)
+            sleep(min(delay, remaining()))
 
 
 def prepare_report(draft: dict, target: Path, week_start: date, command, run_dir: Path) -> tuple[dict, str]:
@@ -243,7 +303,7 @@ def prepare_report(draft: dict, target: Path, week_start: date, command, run_dir
     return report, status
 
 
-def publish(git, command, base: str, report_path: str, week: date, tc_observation) -> None:
+def publish(git, command, base: str, report_path: str, week: date, tc_observation, *, log=None, heartbeat=None) -> None:
     tc_path = ROOT / TC_PATH
     original = git("show", f"{base}:{TC_PATH}")
     expected, status = update_tc(original, tc_observation, week)
@@ -270,7 +330,7 @@ def publish(git, command, base: str, report_path: str, week: date, tc_observatio
     if set(git("diff", "--name-only", base, "HEAD").splitlines()) != set(paths):
         raise ValueError("The weekly commit contains unexpected files")
     require_clean_scope(git, set())
-    run_git_network(git, "push", "origin", "HEAD:refs/heads/main")
+    run_git_network(git, "push", "origin", "HEAD:refs/heads/main", log=log, heartbeat=heartbeat)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -319,8 +379,9 @@ def main(argv: list[str] | None = None) -> int:
                     return command(["git", *arguments], timeout=timeout)
 
                 try:
+                    pre_push_sha = None
                     if not args.verify_only:
-                        base = sync_checkout(git, report_path)
+                        base = sync_checkout(git, report_path, log=log, heartbeat=heartbeat)
                         if not git("ls-tree", "--name-only", base, "--", report_path):
                             draft_path = week_dir / "draft.json"
                             if not draft_path.is_file():
@@ -348,7 +409,11 @@ def main(argv: list[str] | None = None) -> int:
                             _, state["tc_status"] = prepare_report(draft, target, week, command, run_dir)
                             state["tc_note"] = draft["tc_note"]
                             heartbeat({})
-                            publish(git, command, base, report_path, week, draft["tc"])
+                            publish(
+                                git, command, base, report_path, week, draft["tc"],
+                                log=log, heartbeat=heartbeat,
+                            )
+                            pre_push_sha = base
                     command(["node", "scripts/validate-content.mjs", "--weekly", str(target)])
                     report = json.loads(target.read_text(encoding="utf-8"))
                     state["tc_status"] = state.get("tc_status", update_tc(
@@ -356,7 +421,10 @@ def main(argv: list[str] | None = None) -> int:
                     )[1])
                     report_hash = hashlib.sha256(target.read_bytes()).hexdigest()
                     tc_hash = hashlib.sha256((ROOT / TC_PATH).read_bytes()).hexdigest()
-                    sha = verify_publication(report, log, heartbeat=heartbeat, env=env, poll_timeout=args.poll_timeout)
+                    sha = verify_publication(
+                        report, log, heartbeat=heartbeat, env=env,
+                        poll_timeout=args.poll_timeout, pre_push_sha=pre_push_sha,
+                    )
                     if (report_hash != hashlib.sha256(target.read_bytes()).hexdigest()
                             or tc_hash != hashlib.sha256((ROOT / TC_PATH).read_bytes()).hexdigest()):
                         raise ValueError("Report or TC data changed during verification")

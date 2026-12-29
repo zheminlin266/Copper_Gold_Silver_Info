@@ -532,6 +532,11 @@ class ScheduledDailyTests(unittest.TestCase):
                 "HTTP 403 API rate limit exceeded",
                 'Get "https://api.github.com/repos/o/r/commits/main": EOF\n',
                 "unexpected EOF",
+                "Post \"https://api.github.com\": context deadline exceeded",
+                "dial tcp: lookup api.github.com: no such host",
+                "proxyconnect tcp: dial tcp 127.0.0.1:7890: connectex",
+                "wsasend: An existing connection was forcibly closed by the remote host",
+                "http2: server sent GOAWAY and closed the connection",
             ):
                 def transient(command, **kwargs):
                     kwargs["stderr_path"].write_text(message)
@@ -539,6 +544,43 @@ class ScheduledDailyTests(unittest.TestCase):
                 runner.side_effect = transient
                 with self.assertRaises(daily.Pending):
                     daily.execute(["gh", "api"], log)
+
+    def test_fetch_page_read_time_errors_and_invalid_json_are_pending(self):
+        script = (
+            "import http.client, io, subprocess, sys, urllib.request\n"
+            "from unittest.mock import patch\n"
+            "class FakeResponse:\n"
+            "    status = 200\n"
+            "    headers = {}\n"
+            "    def __enter__(self): return self\n"
+            "    def __exit__(self, *a): return False\n"
+            "    def read(self, n=-1):\n"
+            "        if sys.argv[3] == 'reset':\n"
+            "            raise ConnectionResetError('peer reset')\n"
+            "        raise http.client.IncompleteRead(b'partial')\n"
+            "class FakeProc:\n"
+            "    def __init__(self):\n"
+            "        self.stdout = io.BytesIO(b'<html>recovered</html>\\n200')\n"
+            "        self.stderr = io.BytesIO(b'')\n"
+            "        self.returncode = 0\n"
+            "    def wait(self, timeout=None): return 0\n"
+            "    def kill(self): pass\n"
+            "with patch.object(urllib.request, 'urlopen', return_value=FakeResponse()), \\\n"
+            "     patch('shutil.which', return_value='curl'), \\\n"
+            "     patch.object(subprocess, 'Popen', return_value=FakeProc()):\n"
+            "    exec(compile(sys.argv[4], '<fetch>', 'exec'), {'__name__': '__main__'})\n"
+        )
+        with (self.root / "read-err.log").open("w", encoding="utf-8") as log:
+            for mode in ("reset", "incomplete"):
+                out = json.loads(daily.execute(
+                    [daily.sys.executable, "-B", "-c", script,
+                     "https://example.invalid/", "5", mode, daily.FETCH_PAGE_CODE],
+                    log, capture=True, timeout=15,
+                ))
+                self.assertEqual(out, {"status": 200, "text": "<html>recovered</html>"})
+            with patch.object(daily, "execute", return_value="not-json"):
+                with self.assertRaises(daily.Pending):
+                    daily.fetch_page(daily.SITE, log, timeout=5)
 
     def test_unpublished_report_fails_without_push(self):
         real = self.publication_api()

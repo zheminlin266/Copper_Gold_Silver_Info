@@ -33,7 +33,7 @@ TC_PATH = "data/smm_copper_concentrate_index_2026.csv"
 # Socket timeouts alone do not stop a slow-drip body. Run the whole request in
 # the existing supervised process tree, with an absolute remaining-time budget.
 FETCH_PAGE_CODE = """
-import gzip, io, json, shutil, subprocess, sys
+import gzip, http.client, io, json, shutil, subprocess, sys
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -77,7 +77,10 @@ def fetch_via_curl():
         return {"oversized": True}
     if status != 200:
         return {"status": status}
-    return {"status": status, "text": body.decode("utf-8")}
+    try:
+        return {"status": status, "text": body.decode("utf-8")}
+    except UnicodeDecodeError as error:
+        return {"error": f"curl returned invalid UTF-8: {error}"}
 
 
 try:
@@ -90,7 +93,7 @@ try:
                   else {"status": response.status, "text": body.decode("utf-8")})
 except HTTPError as error:
     result = {"status": error.code}
-except (URLError, TimeoutError) as error:
+except (URLError, TimeoutError, http.client.HTTPException, OSError, gzip.BadGzipFile, UnicodeDecodeError) as error:
     fallback = fetch_via_curl() if url.startswith("https://") else None
     result = fallback if fallback is not None else {"error": str(error)}
 print(json.dumps(result))
@@ -241,18 +244,28 @@ def execute(arguments: list[str], log, *, capture: bool = False, timeout: float 
         if arguments[0] == "gh":
             if any(token in details.lower() for token in
                    ("http 429", "http 500", "http 502", "http 503", "http 504", "timeout",
-                    "connection", "could not resolve", "tls handshake", "http 404",
-                    ": eof", "unexpected eof", "broken pipe", "wsarecv", "reset by peer",
-                    "stream error")):
+                    "context deadline exceeded", "connection", "could not resolve",
+                    "no such host", "proxyconnect", "tls handshake", "http 404",
+                    ": eof", "unexpected eof", "broken pipe", "wsarecv", "wsasend",
+                    "forcibly closed", "reset by peer", "stream error", "goaway",
+                    "server closed idle connection", "bad gateway",
+                    "service unavailable", "gateway timeout",
+                    "net/http: request canceled", "http2:")):
                 raise Pending(f"Transient GitHub API failure: {details}")
         raise RuntimeError(f"{arguments[0]} exited with code {result.returncode}: {details}")
     return stdout_path.read_text(encoding="utf-8").strip() if capture else ""
 
 
 def fetch_page(url: str, log, *, timeout: float, heartbeat=None, env=None) -> str:
-    response = json.loads(execute(
+    raw = execute(
         [sys.executable, "-B", "-c", FETCH_PAGE_CODE, url, str(min(45, timeout))],
-        log, capture=True, timeout=timeout, heartbeat=heartbeat, env=env))
+        log, capture=True, timeout=timeout, heartbeat=heartbeat, env=env)
+    try:
+        response = json.loads(raw)
+    except json.JSONDecodeError as error:
+        raise Pending(f"Production fetch returned invalid JSON: {error}") from error
+    if not isinstance(response, dict):
+        raise Pending("Production fetch returned a non-object payload")
     if response.get("oversized"):
         raise TerminalPublicationError("Production page exceeded the 8 MiB verification limit")
     if "error" in response:
